@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "aiboom": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://aiboom.ai/mcp"
+      ]
+    }
+  }
+}

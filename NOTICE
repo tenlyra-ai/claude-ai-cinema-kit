@@ -1,0 +1,24 @@
+Claude AI Cinema Kit
+Copyright 2026 aiboom Contributors (https://aiboom.ai)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+================================================================================
+Upstream & Ecosystem Attribution
+================================================================================
+
+This repository adapts director skill workflow concepts — including plan-first
+cost boundaries, retention hook diagnostics, character turnaround sheets,
+cinematic camera grammar, and storyboard breakdown patterns — inspired by
+nexu-io/opentv under the Apache License, Version 2.0:
+
+  Project:    nexu-io/opentv
+  Copyright:  Copyright 2026 OpenTV Contributors (OpenDesign)
+  License:    Apache License, Version 2.0 (http://www.apache.org/licenses/LICENSE-2.0)
+  Source:     https://github.com/nexu-io/opentv
+
+All Markdown Director Skills, Model Context Protocol (MCP) tool workflows,
+client configurations, original short film blueprints, pricing analyses, and
+validation scripts in this repository are authored specifically for the open
+Streamable HTTP MCP workflow at https://aiboom.ai/mcp. No proprietary external
+CDN templates, binaries, or brand assets from upstream projects are included.

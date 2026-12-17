@@ -1,0 +1,31 @@
+{
+  "name": "claude-ai-cinema-kit",
+  "version": "1.0.0",
+  "description": "Direct a 45-second cinema short film inside Claude, ChatGPT, Cursor, or Antigravity using MCP + Meta Muse Video 2.0, Kling 4.5, Vivix W1.2, Veo 3.1 Lite, and 10 Markdown Director Skills.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "private": false,
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "claude-code",
+    "claude-desktop",
+    "cursor",
+    "chatgpt",
+    "antigravity",
+    "ai-cinema",
+    "ai-video",
+    "muse-video-2",
+    "kling-4-5",
+    "director-skills",
+    "aiboom"
+  ],
+  "homepage": "https://aiboom.ai",
+  "scripts": {
+    "test": "node scripts/validate_kit.mjs",
+    "validate": "node scripts/validate_kit.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
