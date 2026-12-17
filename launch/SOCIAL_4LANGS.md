@@ -21,7 +21,7 @@ Real production receipt for the entire 45-second short (5 2K stills + 8 video sh
 - Legacy $59/mo closed subscriptions: **~$14.40+ burned**
 
 Clone, connect `https://aiboom.ai/mcp` in 60 seconds, and direct from your chat window:
-https://github.com/aiboom-ai/claude-ai-cinema-kit
+https://github.com/tenlyra-ai/claude-ai-cinema-kit
 
 ---
 
@@ -42,7 +42,7 @@ Custo exato do filme completo de 45 segundos (5 keyframes 2K + 8 cenas de video 
 - Assinaturas antigas de $59/mes: **~$14.40+ queimados**
 
 Conecte `https://aiboom.ai/mcp` em 60 segundos e rode seu primeiro roteiro:
-https://github.com/aiboom-ai/claude-ai-cinema-kit
+https://github.com/tenlyra-ai/claude-ai-cinema-kit
 
 ---
 
@@ -63,7 +63,7 @@ Recibo real del cortometraje completo de 45 segundos (5 cuadros 2K + 8 tomas de 
 - Suscripciones tradicionales de $59/mes: **~$14.40+ quemados**
 
 Conecta `https://aiboom.ai/mcp` en 60 segundos y pruebalo hoy:
-https://github.com/aiboom-ai/claude-ai-cinema-kit
+https://github.com/tenlyra-ai/claude-ai-cinema-kit
 
 ---
 
@@ -84,4 +84,4 @@ https://github.com/aiboom-ai/claude-ai-cinema-kit
 - Старые подписки по $59/мес: **от ~$14.40+ за те же кадры**
 
 Подключение `https://aiboom.ai/mcp` занимает 60 секунд:
-https://github.com/aiboom-ai/claude-ai-cinema-kit
+https://github.com/tenlyra-ai/claude-ai-cinema-kit

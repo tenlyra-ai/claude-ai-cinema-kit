@@ -35,7 +35,7 @@ Authentication uses **OAuth 2.1 + PKCE (`S256`) + Dynamic Client Registration** 
 ### 1. Claude Code (CLI)
 
 ```bash
-git clone https://github.com/aiboom-ai/claude-ai-cinema-kit.git
+git clone https://github.com/tenlyra-ai/claude-ai-cinema-kit.git
 cd claude-ai-cinema-kit
 chmod +x configs/claude-code.sh
 ./configs/claude-code.sh

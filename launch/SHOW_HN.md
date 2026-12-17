@@ -2,7 +2,7 @@
 
 **Title:** Show HN: Claude AI Cinema Kit – Direct a 45s short film via MCP + Markdown Director Skills ($2.32)
 
-**URL:** https://github.com/aiboom-ai/claude-ai-cinema-kit
+**URL:** https://github.com/tenlyra-ai/claude-ai-cinema-kit
 
 ---
 

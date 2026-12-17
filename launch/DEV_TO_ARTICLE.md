@@ -13,7 +13,7 @@ Most developers trying AI video hit the exact same wall inside 20 minutes:
 - You pay `$59/mo`+ for expiring credit packs.
 - You prompt a `1080p` video model with "cinematic rain noir scene", hate the camera angle, re-roll four times, and suddenly you just burned `$12` on a single 5-second clip you cannot even edit cleanly into the next shot.
 
-We open-sourced **[claude-ai-cinema-kit](https://github.com/aiboom-ai/claude-ai-cinema-kit)** (Apache-2.0) to replace browser click-farms with a deterministic, version-controlled filmmaking pipeline that runs directly inside **Claude Code, Claude Desktop, Cursor, ChatGPT, or Antigravity** over Model Context Protocol (MCP).
+We open-sourced **[claude-ai-cinema-kit](https://github.com/tenlyra-ai/claude-ai-cinema-kit)** (Apache-2.0) to replace browser click-farms with a deterministic, version-controlled filmmaking pipeline that runs directly inside **Claude Code, Claude Desktop, Cursor, ChatGPT, or Antigravity** over Model Context Protocol (MCP).
 
 ---
 
@@ -55,7 +55,7 @@ If an agent skips `quote` or tries to reuse an expired token, the server rejects
 ## 60-Second Setup in Claude Code
 
 ```bash
-git clone https://github.com/aiboom-ai/claude-ai-cinema-kit.git
+git clone https://github.com/tenlyra-ai/claude-ai-cinema-kit.git
 cd claude-ai-cinema-kit
 ./configs/claude-code.sh
 ```
@@ -107,6 +107,6 @@ ffmpeg -f concat -safe 0 -i renders/concat.txt -i renders/score_noir.mp3 \
 
 Clone the repo, run `npm test` to verify every skill and budget invariant locally, and try directing your first 45-second film straight from your terminal.
 
-- Repo: `github.com/aiboom-ai/claude-ai-cinema-kit`
+- Repo: `github.com/tenlyra-ai/claude-ai-cinema-kit`
 - Live MCP Server: `https://aiboom.ai/mcp`
 - Verified Pricing & 61 Models: `https://aiboom.ai`
