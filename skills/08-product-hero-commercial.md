@@ -32,12 +32,12 @@ Direct clean, agency-grade 15–30s product commercials (hardware, skincare, bev
 | **00 · Multi-Angle Product Sheet** | Still | Front + 3/4 + side composite on gray BG (locks 3D geometry across angles) | `muse_image_2` / `nano_banana_3` | `$0.014`–`$0.085` |
 | **01 · Macro Reveal / SnorriCam Lock** | `5s` | Sensory texture OR body-rig SnorriCam bolted dead-center on product in motion | `vivix_w12` (720p · 5s) | `$0.068` |
 | **02 · Studio Hero Orbit** | `8s` | Controlled studio tabletop move with motivated rim light & authentic foley | `veo31_lite` (720p · 8s + audio) | `$0.203` |
-| **03 · In-Use Context / Mechanics** | `4s` or `8s` | Human interaction spelling out exact physical mechanics (hinge flip vs unscrew) | `muse_video_2` (720p · 4s / 8s) | `$0.432` / `$0.864` |
-| **04 · 4s Brand Packshot Hold** | `4–5s` | Tight dead-on logo start -> pull back/drop to lifestyle payoff + VO from frame 1 | `vivix_w12` (720p · 5s) | `$0.068` |
+| **03 · In-Use Context / Mechanics** | `4s` or `8s` | Human interaction spelling out exact physical mechanics (hinge flip vs unscrew) | `muse_video_2` (720p · 4s / 8s) | `$0.162` / `$0.324` |
+| **04 · Brand Packshot Hold** | `5s` (trim to `4s` in post if desired) | Tight dead-on logo start -> pull back/drop to lifestyle payoff + VO from frame 1 | `vivix_w12` (720p · 5s min) | `$0.068` |
 | **Alt · 1-Photo 45s Phone UGC** | `15–45s` | Single product photo -> continuous handheld smartphone unboxing/review + CTA | `happywan` (480p draft -> 720p/1080p) | Check `quote` |
 | **Audio Bed** | Full track | Minimalist luxury sound design / upbeat brand pulse (2 stereo mixes) | `suno-v6` | `$0.081` |
 
-Total 22s agency-grade commercial spot (including Product Sheet + 2 hero keyframes): **`$0.89–$1.45`** on `aiboom.ai` Club!
+Total runtime is **`22s`** (`5+8+4+5s`) with 4s `muse_video_2` or **`26s`** (`5+8+8+5s`) with 8s `muse_video_2` (`$0.89–$1.45` estimated Club spend; verify exact live rates via `quote`)!
 
 ## 3. Exact `aiboom` MCP Sequence
 

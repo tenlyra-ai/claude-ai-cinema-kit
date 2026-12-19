@@ -1,6 +1,6 @@
 # Claude AI Cinema Kit
 
-**Direct a 45-second cinema short film inside Claude, ChatGPT, Cursor, or Antigravity using MCP + Meta Muse Video 2.0, Kling 4.5, Vivix W1.2, Veo 3.1 Lite, and 10 Markdown Director Skills — with zero video editor and zero `$59/mo` subscription lock-in.**
+**Direct a 45-second cinema short film inside Claude, ChatGPT, Cursor, or Antigravity using MCP + Meta Muse Video 2.0, Kling 4.5, HappyWan, Vivix W1.2, Veo 3.1 Lite, and 13 Markdown Director Skills — with zero video editor and zero `$59/mo` subscription lock-in.**
 
 [![License: Apache-2.0](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](./LICENSE)
 [![MCP Server](https://img.shields.io/badge/MCP-aiboom.ai%2Fmcp-black)](https://aiboom.ai/mcp)
@@ -18,7 +18,7 @@ AI filmmaking in late 2026 broke open once **Meta Muse Video 2.0** (up to 10 pho
 
 **Claude AI Cinema Kit** solves all three with open, inspectable Markdown Director Skills + one remote Streamable HTTP MCP server (`https://aiboom.ai/mcp`) enforcing a strict **`catalog -> quote -> User Confirmation -> start -> status`** contract.
 
-- **Powered by [aiboom.ai](https://aiboom.ai) (`$9/mo` Wholesale Club):** 60–80% cheaper than Higgsfield & Runway, **61 AI models** (30 video, 28 photo, audio & tools), **eternal USD wallet** (unused funds never expire), **100% auto-refund on failed renders**, and **45 free credits** on eligible sign-in.
+- **Powered by [aiboom.ai](https://aiboom.ai) (`$9/mo` Wholesale Club):** 60–80% cheaper than Higgsfield & Runway, **67 AI models** (36 video, 28 photo, 3 audio & tools), **eternal USD wallet** (unused funds never expire), **100% auto-refund on failed renders**, and **45 free credits** on eligible sign-in.
 
 ---
 
@@ -91,24 +91,25 @@ chmod +x configs/antigravity.sh
 
 ## Verified Live Club Pricing vs Legacy `$59/mo` Subscriptions
 
-Live `aiboom.ai` Wholesale Club prices verified against `https://aiboom.ai/prices.json` (17.12.2026):
+Live `aiboom.ai` Wholesale Club prices verified against `https://aiboom.ai/prices.json` (19.12.2026):
 
 | Model ID | Model Name & Spec | `aiboom.ai` Club (`$9/mo`) | Best Role in Kit |
 |---|---|---:|---|
-| `muse_image_2` | Meta Muse Image 2.0 (2K, up to 10 refs) | **`$0.014`** / image | Scene keyframes, crisp signage, prop anchors |
-| `vivix_w12` | Vivix W1.2 (`720p · 5s` + audio, up to 5 refs) | **`$0.068`** / clip | Cold-open hooks, cutaways, rapid UGC tests |
+| `muse_image_2` | Meta Muse Image 2.0 (2K, up to 10 refs) | **`$0.014`** (`$0.0135`) / image | Scene keyframes, crisp signage, prop anchors |
+| `vivix_w12` | Vivix W1.2 (`720p · 5s` + audio, up to 5 refs) | **`$0.068`** base / **`$0.108`** `+ref` | Cold-open hooks, cutaways, rapid UGC tests |
 | `suno-v6` | Suno V6 (`2` full stereo tracks) | **`$0.081`** / run | Original cinema score + alternate stem |
-| `nano_banana_3` | Nano Banana 3 (2K, up to 4 refs) | **`$0.085`** / image | Photoreal lead character turnaround sheets |
-| `veo31_lite` | Veo 3.1 Lite (`720p · 8s` + audio, up to 4 refs) | **`$0.203`** / clip | Wide atmospheric tracking + natural room foley |
-| `kling45` | Kling 4.5 Preview (`480p Draft · 5s` + audio, 2 refs) | **`$0.330`** / clip | Anti-Retry-Tax blocking drafts & anime sakuga |
-| `muse_video_2` | Meta Muse Video 2.0 (`720p · 4s / 8s` + audio, 10 refs) | **`$0.432`** (4s) / **`$0.864`** (8s) | Unbroken hero acting oners & cliffhanger reveals |
+| `nano_banana_3` | Nano Banana 3 (2K, up to 4 refs) | **`$0.085`** (`$0.08505`) / image | Headless-body character sheets & pixel-accurate frame fixes |
+| `veo31_lite` | Veo 3.1 Lite (`720p · 8s` + audio, up to 4 refs) | **`$0.203`** (`$0.2025`) / clip | Wide atmospheric tracking + natural room foley |
+| `muse_video_2` | Meta Muse Video 2.0 (`720p · 4s / 8s` + audio, 10 refs) | **`$0.162`** (4s) / **`$0.324`** (8s) | Unbroken hero acting oners & cliffhanger reveals |
+| `kling45` | Kling 4.5 Preview (`480p Draft · 5s` + audio, 2 refs) | **`$0.331`** (`$0.33075`) / clip | Anti-Retry-Tax blocking drafts & anime sakuga |
+| `happywan` | HappyWan (`480p / 720p · 5s` + audio, up to 4 refs) | **`$0.338`** (480p) / **`$0.675`** (720p) | 45s continuous product ads, 1-photo UGC & Video IDs |
 
 ### Real Production Comparison: Complete 45-Second Noir Short (`NEON RAIN`)
 
 | Metric | `aiboom.ai` Wholesale Club | Legacy `$59/mo` Subscriptions (Higgsfield / Runway) |
 |---|---|---|
 | Monthly Membership Gate | **`$9/mo`** | `$59/mo`+ (often multi-tool stack) |
-| Complete 45s Short (5 stills + 8 shots + 2-track score) | **`$2.32`** (`$2.323` exact) | **`~$14.40+`** effective burn |
+| Complete 45s Short (5 stills + 8 shots + 2-track score) | **`$1.67`** (`$1.6713` exact) | **`~$14.40+`** effective burn |
 | Unused Balance Policy | **Eternal USD wallet** (never expires) | Expiring monthly credits reset to `0` |
 | Failed Upstream Renders | **100% automatic refund** | Support tickets or sunk credit loss |
 | Spend Safety inside AI Agents | Mandatory server-signed `quoteToken` before `start` | None (browser UI only) |
@@ -143,14 +144,14 @@ Drop these `.md` files into Claude Code, Cursor, ChatGPT Projects, or Antigravit
 ## The Anti-Retry-Tax Workflow (`480p -> 1080p`)
 
 ```text
-[TIER 1: FRAMING & CAST LOCK]  $0.014 (muse_image_2) / $0.085 (nano_banana_3)
+[TIER 1: FRAMING & CAST LOCK]  $0.0135 (muse_image_2) / $0.085 (nano_banana_3)
          |  Verify lens, light, face invariants, and spelling BEFORE motion
          v
-[TIER 2: MOTION DRAFT PASS]    $0.068 (vivix_w12 720p) / $0.330 (kling45 480p Draft)
+[TIER 2: MOTION DRAFT PASS]    $0.068-$0.108 (vivix_w12 720p) / $0.331 (kling45 480p Draft)
          |  Verify 5 Promotion Gates: axis, anatomy, pacing, lip-sync, edit fit
          |  (kling45 480p is ~4x cheaper than 1080p — kill bad prompts cheaply)
          v
-[TIER 3: WINNER MASTER RENDER] muse_video_2 ($0.432/$0.864) or kling45 1080p
+[TIER 3: WINNER MASTER RENDER] muse_video_2 ($0.162/$0.324) or kling45 1080p / happywan
             Run ONLY on proven keyframes & prompts — 1 clean take, zero waste
 ```
 
@@ -173,7 +174,7 @@ Inspect [`examples/neon-rain-45s-noir/`](./examples/neon-rain-45s-noir/) for a 1
 - [`README.md`](./examples/neon-rain-45s-noir/README.md) — Production bible, cast invariants, lighting guide, and 1-command `ffmpeg` stitch (no GUI NLE needed).
 - [`storyboard.json`](./examples/neon-rain-45s-noir/storyboard.json) — 5 stills + 8 timed shots summing to **45s exact** + Suno V6 score.
 - [`mcp-calls.json`](./examples/neon-rain-45s-noir/mcp-calls.json) — Complete 43-step `catalog -> quote -> confirm -> start -> status` execution trace.
-- [`cost-receipt.md`](./examples/neon-rain-45s-noir/cost-receipt.md) — Exact **`$2.32`** Club receipt vs **`~$14.40+`** legacy burn.
+- [`cost-receipt.md`](./examples/neon-rain-45s-noir/cost-receipt.md) — Exact **`$1.67`** (`$1.6713`) Club receipt vs **`~$14.40+`** legacy burn.
 
 ---
 
@@ -186,9 +187,9 @@ npm test
 ```
 
 The test suite ([`scripts/validate_kit.mjs`](./scripts/validate_kit.mjs)) verifies:
-- All 10 Director Skills exist, sit within 80–160 lines, have valid YAML frontmatter, enforce `catalog -> quote -> start -> status`, and include spend guardrails.
+- All 13 Director Skills exist, sit within 80–160 lines, have valid strict YAML frontmatter (no unquoted `#` comment traps), enforce `catalog -> quote -> start -> status` in order, respect model duration limits, and include spend guardrails.
 - All JSON config & blueprint files parse cleanly and shell installers pass `bash -n`.
-- `examples/neon-rain-45s-noir/storyboard.json` durations sum to exactly `45s`, every unit cost matches verified `aiboom.ai/prices.json` rates, every `subtotalUsd` and `totalUsd` (`$2.323`) matches exact arithmetic, and every `start` call in `mcp-calls.json` has a preceding `quote` + confirmation gate.
+- `examples/neon-rain-45s-noir/storyboard.json` durations sum to exactly `45s`, every unit cost matches verified live `aiboom.ai/prices.json` Club rates (including `vivix_w12` `+ref` surcharge), every `subtotalUsd` and `totalUsd` (`$1.6713` / `$1.67`) matches exact arithmetic, and every `start` call in `mcp-calls.json` has a preceding matching `quote` + confirmation gate.
 - Zero forbidden strings, leaked secrets, tokens, or unapproved pricing multipliers anywhere in the repository.
 
 ---
@@ -209,4 +210,4 @@ Licensed under the **Apache License, Version 2.0** — see [`LICENSE`](./LICENSE
 Adapted director skill structural concepts (plan-first boundaries, hook diagnostics, casting turnarounds, camera grammar, storyboard breakdowns) are attributed to `nexu-io/opentv` (`Copyright 2026 OpenTV Contributors (OpenDesign)`, Apache-2.0) in [`NOTICE`](./NOTICE).
 
 - Live MCP Server: [https://aiboom.ai/mcp](https://aiboom.ai/mcp)
-- Pricing & 61 Live Models: [https://aiboom.ai](https://aiboom.ai)
+- Pricing & 67 Live Models: [https://aiboom.ai](https://aiboom.ai)

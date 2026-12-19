@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Claude AI Cinema Kit — Claude Code Installer
-# Registers https://aiboom.ai/mcp (Streamable HTTP + OAuth 2.1) and installs the 10 Director Skills.
+# Registers https://aiboom.ai/mcp (Streamable HTTP + OAuth 2.1) and installs the 13 Director Skills.
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 SKILLS_SRC="${REPO_DIR}/skills"
@@ -45,7 +45,7 @@ else
   SKILLS_DEST="${HOME}/.claude/skills/claude-ai-cinema-kit"
 fi
 
-echo "[1/2] Installing 10 Director Skills -> ${SKILLS_DEST}"
+echo "[1/2] Installing 13 Director Skills -> ${SKILLS_DEST}"
 if [[ "${DRY_RUN}" == "true" ]]; then
   echo "  [dry-run] mkdir -p \"${SKILLS_DEST}\" && cp \"${SKILLS_SRC}\"/*.md \"${SKILLS_DEST}/\""
 else

@@ -50,7 +50,7 @@ Never prompt an emotion label — prompt the physical optics that induce that em
 - **Crisp Signage, Reflections & Multi-Ref Keyframes:** `muse_image_2` (2K · `$0.014`, up to 10 refs).
 - **Photorealistic Skin Texture, Fabric & Portrait Keyframes:** `nano_banana_3` (2K · `$0.085`, up to 4 refs).
 - **Wide Atmospheric Tracking & Environmental Physics (Rain, Fog, Headlights):** `veo31_lite` (720p · 8s + audio · `$0.203`).
-- **Sustained Acting, Micro-Expressions & Multi-Ref Continuity:** `muse_video_2` (720p · 4s `$0.432` / 8s `$0.864`, up to 10 refs).
+- **Sustained Acting, Micro-Expressions & Multi-Ref Continuity:** `muse_video_2` (720p · 4s `$0.162` / 8s `$0.324`, up to 10 refs).
 - **Fast Blocking / Kinetic Camera Choreography Drafts:** `kling45` (480p Draft · 5s + audio · `$0.33`, start + optional end keyframe) or `vivix_w12` (720p · 5s · `$0.068`).
 
 ## 5. Exact `aiboom` MCP Sequence
@@ -94,6 +94,6 @@ Build every prompt in this exact six-part sequence:
 
 - [ ] **One Move Rule:** Never combine two competing camera axes (e.g., reject "orbit + crane + whip-pan" in a 5s clip).
 - [ ] **Zero Vague Adjectives:** Strip "masterpiece, 8k, hyperrealistic, trending, cinematic lighting" — replace with optical lens + practical fixture.
-- [ ] **Keyframe-First Lock:** Always anchor complex lighting or architecture via `muse_image_2` (`$0.014`) before animating video (`$0.068`–`$0.864`).
+- [ ] **Keyframe-First Lock:** Always anchor complex lighting or architecture via `muse_image_2` (`$0.0135`) before animating video (`$0.068`–`$0.331`).
 - [ ] **Anti-Plastic Check:** Explicitly describe skin pores, wet hair strands, fabric creases, and imperfect reflections to defeat synthetic smoothness.
 - [ ] **Quote Before Every Take:** Never generate blind; confirm every `quoteToken` budget line with the user first.

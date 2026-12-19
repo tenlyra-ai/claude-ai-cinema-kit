@@ -42,30 +42,33 @@ Choose the lightest method that eliminates randomness for your shot:
 4. **Leave Fluids Blank:** For liquid splashes/pours in commercial blockouts, leave fluid shots blank/black and let the video model simulate real fluid physics.
 5. **Two-Halves Prompt ("One Edit, Three Worlds"):** Separate your prompt into **Half 1 (Immutable Structural Lock: cuts, camera path, timing)** and **Half 2 (Swappable Style Layer: genre, palette, 2D/3D/live-action)** to pitch multiple visual worlds from one locked edit.
 
-## 4. Exact `aiboom` MCP Sequence
+## 4. Exact `aiboom` MCP Sequence (Separate Single-Use Token Per Asset)
 
 ```json
 // Step 1: Check live model specs, resolutions, and maxRefs ($0)
 { "tool": "catalog", "arguments": {} }
 
-// Step 2: Quote 3/4 location master + optional color-coded blocking map ($0)
+// Step 2 (Asset A — 3/4 Location Still): quote -> User Approve -> start -> status
 { "tool": "quote", "arguments": { "modelId": "muse_image_2", "aspect": "16:9" } }
+{ "tool": "start", "arguments": { "quoteToken": "<quoteToken-loc>", "prompt": "3/4 angle sunlit cafe corner, tall left window, brass table lamp right, natural shadows, no people." } }
+{ "tool": "status", "arguments": { "jobId": "<jobId-loc>" } }
+
+// Step 3 (Asset B — Color-Coded Blocking Map): separate quote -> User Approve -> start -> status
+{ "tool": "quote", "arguments": { "modelId": "muse_image_2", "aspect": "16:9" } }
+{ "tool": "start", "arguments": { "quoteToken": "<quoteToken-map>", "prompt": "Clean top-down blocking diagram: Orange circle left by window, Blue circle right by brass lamp, dashed camera arrow from 5 o'clock." } }
+{ "tool": "status", "arguments": { "jobId": "<jobId-map>" } }
+
+// Step 4 (Video Shot using both returned URLs): quote -> User Approve -> start -> status
 { "tool": "quote", "arguments": { "modelId": "happywan", "aspect": "16:9", "seconds": 10, "resolution": "480p", "refCount": 2 } }
-
-// Step 3: Present Blocking Plan + Cost Table -> WAIT for explicit user "Approve"
-
-// Step 4: Generate 3/4 Location Anchor or Blocking Map -> Approve -> Run 480p Draft Video
 {
   "tool": "start",
   "arguments": {
-    "quoteToken": "<quoteToken-from-quote>",
-    "imageUrls": ["<approved-location-3q-url>", "<approved-blocking-map-url>"],
-    "prompt": "Map controls placement only; reference photos control appearance; colors are labels. 0-2s wide establishing lock: Orange Character A seated left by tall window, Blue Character B seated right beside brass lamp. 2-6s smooth handheld orbit starting at 5 o'clock moving to 3/4 close-up on Character A as she slides folder forward and says quietly: 'Check page three.' 6-10s reverse over-shoulder on Character B keeping lamp visible behind right shoulder. Natural motivated window daylight, minimum sound effects."
+    "quoteToken": "<quoteToken-video>",
+    "imageUrls": ["<url-from-jobId-loc>", "<url-from-jobId-map>"],
+    "prompt": "Map controls placement only; reference photo controls appearance; colors are labels. 0-2s wide establishing lock: Orange Character A seated left by tall window, Blue Character B right by brass lamp. 2-6s smooth handheld orbit from 5 o'clock to 3/4 close-up on Character A saying: 'Check page three.' 6-10s over-shoulder reverse on Character B. Motivated window daylight, minimum sound effects."
   }
 }
-
-// Step 5: Poll status -> Inspect blocking fidelity before promoting to 1080p master
-{ "tool": "status", "arguments": { "jobId": "<jobId-from-start>" } }
+{ "tool": "status", "arguments": { "jobId": "<jobId-video>" } }
 ```
 
 ## 5. Anti-Drift Continuity Checklist

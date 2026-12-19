@@ -39,9 +39,9 @@ Every recurring character must have **three unmistakable visual invariants** tha
 
 | Casting Use Case | Model | Club Cost | Max Refs | Why |
 |---|---|---|---|---|
-| **Photoreal Hero Lead (Skin/Portrait Fidelity)** | `seedream_55` / `flux_kontext_pro` (`16:9` 4K) | Check `quote` | 4 | Natural asymmetrical skin texture without plasticky/symmetrical drift |
+| **Photoreal Hero Lead (Skin/Portrait Fidelity)** | `seedream_55` (2K) / `flux_kontext_pro` (1K) + `image_upscale` (4K) | Check `quote` | 4 | Natural asymmetrical skin texture; add `image_upscale` when 4K detail is needed |
 | **Rapid Casting Exploration (Faces/Outfits)** | `muse_image_2` (2K · `16:9`) | `$0.014` / sheet | 10 | Ultra-low cost exploration (10–20 look variants for pennies) |
-| **Video Character Sheet (Video ID · Voice + Acting)** | `happywan` (`1080p` · 5–10s) | Check `quote` | 2 | Locks voice timbre, laugh, facial dynamics, and 360-degree silhouette |
+| **Video Character Sheet (Video ID · Voice + Acting)** | `happywan` (`1080p` · 5–10s) | Check `quote` | 4 | Locks voice timbre, laugh, facial dynamics, and 360-degree silhouette |
 | **Stylized / Anime / Prop-Heavy Wardrobe** | `nano_banana_3` (`16:9` 2K) | `$0.085` / sheet | 4 | Crisp logos, props, and stylized turnarounds |
 
 **Anti-Drift 3-Panel Static Layout (`16:9` on Seamless `#808080` Neutral Gray):**
@@ -63,12 +63,12 @@ Every recurring character must have **three unmistakable visual invariants** tha
 
 // Step 3: Present Cast Bible + Cost Table ($0.085 / $0.014 per sheet) -> WAIT for "Approve"
 
-// Step 4: Generate canonical turnaround sheet
+// Step 4: Generate canonical 3-panel headless-body turnaround sheet on #808080 gray
 {
   "tool": "start",
   "arguments": {
     "quoteToken": "<quoteToken-from-quote>",
-    "prompt": "Professional film wardrobe casting turnaround sheet on clean seamless neutral light-gray cyclorama studio background, even flat softbox lighting, zero color cast. Four aligned views of the same character: full-body front view, full-body 3/4 profile view, full-body back view, and head-and-shoulders neutral portrait inset. Subject: Detective Mara Vance, mid-30s woman with weathered natural skin, wet dark chin-length bob tucked behind left ear, faint scar above right brow, wearing heavy matte charcoal wool trench coat with upturned collar, dark turtleneck, black leather gloves, holding aged brass pocket chronometer. Sharp focus, photographic wardrobe continuity reference, no text labels."
+    "prompt": "Three-panel cinema wardrobe sheet on flat neutral #808080 mid-gray cyclorama background, directional key lighting with natural skin pores and subtle facial asymmetry, zero color cast. Left two panels: neck-down headless full-body front view and neck-down headless full-body rear view showing silhouette and garments only (omit heads completely on wide body panels). Right panel: single high-resolution close-up portrait of Detective Mara Vance, mid-30s woman with natural skin texture, dark chin-length bob tucked behind left ear, faint scar above right brow. Wearing matte charcoal wool trench coat, dark turtleneck, leather gloves, holding aged brass chronometer. No text labels, no arrows, no grid lines."
   }
 }
 

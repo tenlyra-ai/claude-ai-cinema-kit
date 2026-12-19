@@ -44,29 +44,31 @@ Never fight video diffusion models to render crisp SaaS UI, scoreboards, tournam
 ### D. Smartphone Proxy VFX ("Keep-List + Timed Delta")
 - Film a 10s handheld phone clip (walking, driving, stairs, finger-snap) -> build an exhaustive **Keep-List** locking face, voice, lip-sync, jewelry, clothing, car interior, and handheld shake -> specify **exact trigger second** (`"at 00:03.2 on finger snap, swap background to sunset desert with warm orange bounce light across face and dashboard"`).
 
-## 3. Exact `aiboom` MCP Sequence (2D-in-3D Short + 3 A/B Thumbnails)
+## 3. Exact `aiboom` MCP Sequence (Per-Asset Single-Use `quoteToken` Discipline)
+
+Every generated image or score requires its **own** `quote -> User Approve -> start(quoteToken) -> status` cycle (never reuse one `quoteToken` across multiple assets):
 
 ```json
 // Step 1: Verify live models & rates ($0)
 { "tool": "catalog", "arguments": {} }
 
-// Step 2: Quote 4 rich 3D backdrops ($0.056) + 3 A/B Thumbnails ($0.042) + Score ($0.081) ($0)
+// Step 2 (Example: 1 Backdrop + 1 Score; repeat individual quote/start/status per extra backdrop or A/B thumbnail):
+// 2a. Quote & confirm Backdrop #1
 { "tool": "quote", "arguments": { "modelId": "muse_image_2", "aspect": "9:16" } }
-{ "tool": "quote", "arguments": { "modelId": "suno-v6" } }
-
-// Step 3: Present Script (61s with 6x 10s re-hooks) + Budget ($0.18 total!) -> WAIT for "Approve"
-
-// Step 4: Generate 3D backdrop asset for 2D-in-3D HyperFrames composition
+// -> Present itemized total for all planned assets (e.g. 4 backdrops + 3 thumbnails + 1 score = 8 separate tokens) -> WAIT for "Approve"
 {
   "tool": "start",
   "arguments": {
-    "quoteToken": "<quoteToken-for-muse_image_2>",
-    "prompt": "Vertical 9:16 Pixar-grade 3D miniature aircraft cabin interior cutaway, 1952 vintage square airplane window glowing with cold blue high-altitude skylight, realistic depth of field, empty foreground space for 2D character overlay, zero text, crisp physical lighting."
+    "quoteToken": "<quoteToken-backdrop-1>",
+    "prompt": "Vertical 9:16 stylized 3D miniature aircraft cabin interior cutaway, 1952 vintage square airplane window glowing with cold blue high-altitude skylight, realistic depth of field, empty foreground space for 2D character overlay, zero text, crisp physical lighting."
   }
 }
+{ "tool": "status", "arguments": { "jobId": "<jobId-backdrop-1>" } }
 
-// Step 5: Poll status -> Wire signed PNG URL into HyperFrames HTML timeline + voiceover
-{ "tool": "status", "arguments": { "jobId": "<jobId-from-start>" } }
+// 2b. Separate quote -> start -> status for Score (and separately for each additional backdrop/thumbnail)
+{ "tool": "quote", "arguments": { "modelId": "suno-v6" } }
+{ "tool": "start", "arguments": { "quoteToken": "<quoteToken-score>", "prompt": "Upbeat minimalist chiptune synth documentary underscore, clean rhythmic pulse, no vocals, 118 BPM." } }
+{ "tool": "status", "arguments": { "jobId": "<jobId-score>" } }
 ```
 
 ## 4. Anti-Drift Continuity Checklist

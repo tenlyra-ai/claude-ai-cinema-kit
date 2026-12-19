@@ -31,21 +31,21 @@ Always check live `durations` and `durationRange` via `catalog` so every shot is
 
 | Model ID | Allowed Durations | Resolutions | Max Refs | Native Audio | Verified Club Price | Best Role in Breakdown |
 |---|---|---|---|---|---|---|
-| `muse_image_2` | Still (2K) | 2K | 10 | No | `$0.014` / img | Scene keyframes, text/signage, prop locks |
-| `nano_banana_3` | Still (2K) | 2K | 4 | No | `$0.085` / img | Hero character turnaround & skin realism |
-| `vivix_w12` | `5–15s` (`5, 10, 15`) | `720p, 1080p, 2k` | 5 | Yes | `$0.068` (720p · 5s) | Fast hooks, cutaways, kinetic chase beats |
-| `veo31_lite` | `8s` only | `720p` | 4 | Yes | `$0.203` (720p · 8s) | Wide atmospheric tracking + natural SFX |
-| `kling45` | `3–45s` (`5, 10, 15, 30, 45`) | `480p, 1080p` | 2 | Yes | `$0.330` (480p · 5s) | High-motion blocking draft & anime/cinema |
-| `muse_video_2` | `4–30s` (`5, 10, 15, 30`, range `4–30`) | `720p` | 10 | Yes | `$0.432` (4s) / `$0.864` (8s) | Hero acting, dialogue, 10-ref continuity |
+| `muse_image_2` | Still (2K) | 2K | 10 | No | `$0.0135` / img | Scene keyframes, text/signage, prop locks |
+| `nano_banana_3` | Still (2K) | 2K | 4 | No | `$0.08505` / img | Headless-body turnaround & skin realism |
+| `vivix_w12` | `5–15s` (`5, 10, 15`) | `720p, 1080p, 2k` | 5 | Yes | `$0.068` base / `$0.108` `+ref` | Fast hooks, cutaways, kinetic chase beats |
+| `veo31_lite` | `8s` only | `720p` | 4 | Yes | `$0.2025` (720p · 8s) | Wide atmospheric tracking + natural SFX |
+| `kling45` | `3–45s` (`5, 10, 15, 30, 45`) | `480p, 1080p` | 2 | Yes | `$0.33075` (480p · 5s) | High-motion blocking draft & anime/cinema |
+| `muse_video_2` | `4–30s` (`5, 10, 15, 30`, range `4–30`) | `720p` | 10 | Yes | `$0.162` (4s) / `$0.324` (8s) | Hero acting, dialogue, 10-ref continuity |
 | `suno-v6` | Full stereo score | Audio | N/A | Yes (2 tracks) | `$0.081` / run | Cohesive original film score + alt stem |
 
 **Reference 45-Second Short Film Slot Equation (`8` shots = `45s` exact):**
-- `4 × 5s` (`vivix_w12`) = `20s` (`$0.272`)
-- `1 × 5s` (`kling45` 480p Draft) = `5s` (`$0.330`)
-- `1 × 8s` (`veo31_lite`) = `8s` (`$0.203`)
-- `1 × 8s` (`muse_video_2`) = `8s` (`$0.864`)
-- `1 × 4s` (`muse_video_2`) = `4s` (`$0.432`)
-- Plus `1 × nano_banana_3` (`$0.085`) + `4 × muse_image_2` (`$0.056`) + `1 × suno-v6` (`$0.081`) = **`$2.323` (`$2.32`) total!**
+- `4 × 5s` (`vivix_w12` 720p `+ref`) = `20s` (`$0.432`)
+- `1 × 5s` (`kling45` 480p Draft) = `5s` (`$0.33075`)
+- `1 × 8s` (`veo31_lite`) = `8s` (`$0.2025`)
+- `1 × 8s` (`muse_video_2`) = `8s` (`$0.324`)
+- `1 × 4s` (`muse_video_2`) = `4s` (`$0.162`)
+- Plus `1 × nano_banana_3` (`$0.08505`) + `4 × muse_image_2` (`$0.054`) + `1 × suno-v6` (`$0.081`) = **`$1.6713` (`$1.67`) total!**
 
 ## 3. Exact `aiboom` MCP Sequence
 
@@ -97,5 +97,5 @@ Ensure zero contradictions between consecutive shots:
 ## 7. Cost Guardrails
 
 - **Hard Pre-Production Budget Ceiling:** Ask the user for a max USD budget (default `$2.50` for a 45s short) before selecting hero video models.
-- **80/20 Spend Allocation:** Reserve `muse_video_2` (`$0.432`–`$0.864`) for the 2–3 emotional hero/dialogue shots; run establishing, cutaway, and action connective tissue on `vivix_w12` (`$0.068`) and `veo31_lite` (`$0.203`).
+- **80/20 Spend Allocation:** Reserve `muse_video_2` (`$0.162`–`$0.324`) for the 2–3 emotional hero/dialogue shots; run establishing, cutaway, and action connective tissue on `vivix_w12` (`$0.068` base / `$0.108` `+ref`) and `veo31_lite` (`$0.2025`).
 - **Zero Surprise Overruns:** Present exact `stillsUsd + videoUsd + audioUsd = totalUsd` alongside legacy `$59/mo` comparison so the user signs off with total clarity.

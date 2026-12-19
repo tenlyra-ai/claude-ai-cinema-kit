@@ -38,7 +38,7 @@ AI video fails on fight scenes when prompts ask for "epic fast sword fight." Bre
 - **Start + End Keyframe Anchors (`muse_image_2` · `$0.014`):** Generate BOTH the opening stance (`KF-START`) and final landing pose (`KF-END`) in locked cel style (`16:9` or `9:16`). Because `kling45` accepts `maxRefs: 2` (`start_image_url` + `end_image_url`), pairing two `$0.014` frames forces exact silhouette continuity across an entire 5s stunt!
 - **Hero Sakuga Choreography (`kling45`):** Start at `480p` (`$0.33` / 5s + audio) with `imageUrls: [start_url, end_url]`. Kling 4.5 supports `3–45s` and excels at anime timing, smears, and native battle Foley/dialogue. Promote ONLY winning takes to `1080p`.
 - **Speed-Lines, Reaction Cuts & Debris Inserts (`vivix_w12` · `$0.068` / 5s):** Ideal for 5s eye-narrowing close-ups, energy charge cutaways, and footwork slides at a fraction of hero cost.
-- **Sustained Character Monologue + Action (`muse_video_2` · `$0.432` 4s / `$0.864` 8s):** Up to 10 photo refs keep intricate armor, scarves, and emblems rock-solid during dramatic dialogue beats.
+- **Sustained Character Monologue + Action (`muse_video_2` · `$0.162` 4s / `$0.324` 8s):** Up to 10 photo refs keep intricate armor, scarves, and emblems rock-solid during dramatic dialogue beats.
 - **Anime OST Battle Track (`suno-v6` · `$0.081`):** Generate 2 stereo orchestral-rock / synth-taiko stems in one call.
 
 ## 4. Exact `aiboom` MCP Sequence
