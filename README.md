@@ -118,7 +118,7 @@ See the full itemized receipt in [`examples/neon-rain-45s-noir/cost-receipt.md`]
 
 ---
 
-## The 10 Markdown Director Skills (`skills/`)
+## The 13 Markdown Director Skills (`skills/`)
 
 Drop these `.md` files into Claude Code, Cursor, ChatGPT Projects, or Antigravity. Every skill enforces **`catalog -> quote -> User Confirmation -> start -> status`**, exact model routing, prompt anatomy, anti-drift checklists, and spend caps:
 
@@ -127,13 +127,16 @@ Drop these `.md` files into Claude Code, Cursor, ChatGPT Projects, or Antigravit
 | 01 | [`01-short-drama-director.md`](./skills/01-short-drama-director.md) | 5-act `9:16` vertical micro-drama episodes with subtitle safe zones | Confirm before `start` |
 | 02 | [`02-3s-hook-and-cliffhanger-doctor.md`](./skills/02-3s-hook-and-cliffhanger-doctor.md) | Diagnose & rewrite flat 0–3s openings and episode cliffhangers | Plan-only (`$0` default) |
 | 03 | [`03-cinematic-shot-and-camera-grammar.md`](./skills/03-cinematic-shot-and-camera-grammar.md) | Emotion-to-lens translation, motivated lighting, single-axis camera moves | Plan & quote |
-| 04 | [`04-character-casting-turnaround.md`](./skills/04-character-casting-turnaround.md) | 3-invariant cast bible + 2K turnaround sheets + multi-ref `CAST_LOCK` | Confirm before `start` |
+| 04 | [`04-character-casting-turnaround.md`](./skills/04-character-casting-turnaround.md) | Headless-body 4K sheets + 2-panel Video ID + 1-pass state versioning | Confirm before `start` |
 | 05 | [`05-storyboard-runtime-breakdown.md`](./skills/05-storyboard-runtime-breakdown.md) | Script to exact-duration `storyboard.json` + pre-render USD budget | Plan & quote |
 | 06 | [`06-anime-sakuga-action-director.md`](./skills/06-anime-sakuga-action-director.md) | Sakuga anticipation/impact/follow-through + `kling45` start/end bookends | Confirm before `start` |
 | 07 | [`07-one-shot-muse-cinema.md`](./skills/07-one-shot-muse-cinema.md) | Unbroken `4–30s` Meta Muse Video 2.0 Steadicam oners with 10-ref packing | Confirm before `start` |
-| 08 | [`08-product-hero-commercial.md`](./skills/08-product-hero-commercial.md) | Studio tabletop commercials with verbatim typography & logo lock | Confirm before `start` |
+| 08 | [`08-product-hero-commercial.md`](./skills/08-product-hero-commercial.md) | Multi-angle product sheets, SnorriCam, 4s packshot & HappyWan 45s UGC | Confirm before `start` |
 | 09 | [`09-15s-ugc-ad-factory.md`](./skills/09-15s-ugc-ad-factory.md) | 3 modular 5s hooks + shared body in natural smartphone realism (`<$1.25`) | Confirm before `start` |
 | 10 | [`10-draft480p-anti-retry-tax.md`](./skills/10-draft480p-anti-retry-tax.md) | 3-tier `Still -> 480p/720p Draft -> 1080p Master` Anti-Retry-Tax pipeline | Confirm before `start` |
+| 11 | [`11-previs-3d-blocking-and-camera-map.md`](./skills/11-previs-3d-blocking-and-camera-map.md) | Clay 3D previs, color-coded top-down blocking maps & 2s contact shots | Confirm before `start` |
+| 12 | [`12-anti-slop-take-doctor.md`](./skills/12-anti-slop-take-doctor.md) | 3-tier `Integrity -> Logic -> Cinema` triage, 7 slop tells & Frame-Fix Loop | Plan & quote |
+| 13 | [`13-hybrid-motion-and-viral-shorts.md`](./skills/13-hybrid-motion-and-viral-shorts.md) | Code+AI motion graphics, 61s+ 3-style Shorts & Keep-List smartphone VFX | Confirm before `start` |
 
 ---
 

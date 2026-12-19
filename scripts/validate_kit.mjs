@@ -109,8 +109,8 @@ check("package.json valid JSON with Apache-2.0 and test script", () => {
   assert(pkg.scripts && pkg.scripts.test, "Missing scripts.test");
 });
 
-// 2. All 10 Director Skills
-console.log("\n2. Director Skills (skills/01..10)");
+// 2. All 13 Director Skills
+console.log("\n2. Director Skills (skills/01..13)");
 const EXPECTED_SKILLS = [
   "01-short-drama-director.md",
   "02-3s-hook-and-cliffhanger-doctor.md",
@@ -122,9 +122,12 @@ const EXPECTED_SKILLS = [
   "08-product-hero-commercial.md",
   "09-15s-ugc-ad-factory.md",
   "10-draft480p-anti-retry-tax.md",
+  "11-previs-3d-blocking-and-camera-map.md",
+  "12-anti-slop-take-doctor.md",
+  "13-hybrid-motion-and-viral-shorts.md",
 ];
 
-check("Exact 10 required skills exist in skills/", () => {
+check("Exact 13 required skills exist in skills/", () => {
   const actual = fs
     .readdirSync(path.join(ROOT, "skills"))
     .filter((f) => f.endsWith(".md"))

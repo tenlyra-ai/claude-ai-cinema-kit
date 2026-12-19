@@ -25,17 +25,19 @@ Direct clean, agency-grade 15–30s product commercials (hardware, skincare, bev
 - **Mandatory MCP Flow:** `catalog` -> `quote` -> **User Confirmation Gate** -> `start` (with `quoteToken`) -> `status`.
 - **Label-Safety Rule:** Never let a video model invent a brand label from text alone. Always start from either (a) the user's real product photo URL or (b) a verified `muse_image_2` (`$0.014`) studio keyframe inspected and approved by the user BEFORE quoting any video render.
 
-## 2. Commercial Four-Shot Architecture (21s–25s Spot)
+## 2. Commercial Architectures: 4-Shot Studio Spot OR 1-Photo 45s UGC
 
 | Shot | Duration | Visual Function | Model Route | Club Cost |
 |---|---|---|---|---|
-| **01 · Macro Reveal** | `5s` | Tight sensory texture (condensation bead, brushed aluminum chamfer, fabric weave) | `vivix_w12` (720p · 5s) | `$0.068` |
-| **02 · Studio Hero Orbit** | `8s` | Controlled studio tabletop move showcasing product silhouette & practical rim light | `veo31_lite` (720p · 8s + audio) | `$0.203` |
-| **03 · In-Use Context** | `4s` or `8s` | Real human hand interacting naturally with product + locked label fidelity | `muse_video_2` (720p · 4s / 8s) | `$0.432` / `$0.864` |
-| **04 · Clean Packshot End-Card** | `5s` | Still-to-subtle-push hero packshot with generous negative space for offer text | `vivix_w12` (720p · 5s) | `$0.068` |
+| **00 · Multi-Angle Product Sheet** | Still | Front + 3/4 + side composite on gray BG (locks 3D geometry across angles) | `muse_image_2` / `nano_banana_3` | `$0.014`–`$0.085` |
+| **01 · Macro Reveal / SnorriCam Lock** | `5s` | Sensory texture OR body-rig SnorriCam bolted dead-center on product in motion | `vivix_w12` (720p · 5s) | `$0.068` |
+| **02 · Studio Hero Orbit** | `8s` | Controlled studio tabletop move with motivated rim light & authentic foley | `veo31_lite` (720p · 8s + audio) | `$0.203` |
+| **03 · In-Use Context / Mechanics** | `4s` or `8s` | Human interaction spelling out exact physical mechanics (hinge flip vs unscrew) | `muse_video_2` (720p · 4s / 8s) | `$0.432` / `$0.864` |
+| **04 · 4s Brand Packshot Hold** | `4–5s` | Tight dead-on logo start -> pull back/drop to lifestyle payoff + VO from frame 1 | `vivix_w12` (720p · 5s) | `$0.068` |
+| **Alt · 1-Photo 45s Phone UGC** | `15–45s` | Single product photo -> continuous handheld smartphone unboxing/review + CTA | `happywan` (480p draft -> 720p/1080p) | Check `quote` |
 | **Audio Bed** | Full track | Minimalist luxury sound design / upbeat brand pulse (2 stereo mixes) | `suno-v6` | `$0.081` |
 
-Total 22s agency-grade commercial spot (including 3 `muse_image_2` hero keyframes `$0.042`): **`$0.894` (`$0.89`)** on `aiboom.ai` Club!
+Total 22s agency-grade commercial spot (including Product Sheet + 2 hero keyframes): **`$0.89–$1.45`** on `aiboom.ai` Club!
 
 ## 3. Exact `aiboom` MCP Sequence
 
@@ -72,10 +74,10 @@ Total 22s agency-grade commercial spot (including 3 `muse_image_2` hero keyframe
 
 ## 5. Anti-Drift Continuity Checklist
 
-- [ ] **Real Product Reference First:** Always ask the user for 1–3 clean product photo URLs (`front`, `angle`, `detail`) before generating.
-- [ ] **Spelling Inspection Gate:** Inspect the rendered `muse_image_2` (`$0.014`) keyframe for zero garbled letters before calling `start` on any video model.
-- [ ] **Optional 4K Pre-Upscale:** For intricate watch dials or small cosmetic labels, run `image_upscale` on the approved still before animating.
-- [ ] **Slow Camera Velocity:** Keep camera sweeps under 20 degrees per 5s so front-facing labels stay sharp and readable without motion smear.
+- [ ] **Multi-Angle Product Sheet Built:** Never animate a rotating product from 1 flat photo; generate a front + 3/4 composite sheet first so back/sides never warp.
+- [ ] **Mechanics Spelled Out:** Explicitly state how caps, pumps, latches, or hinges open so hands interact physically rather than morphing.
+- [ ] **Frame-Fix Loop for Garbled Text:** If a generated video clip slightly misspells a label, extract the frame, repair ONLY the text in `nano_banana_3` / `seedream_55`, and re-feed as reference.
+- [ ] **Readable Packshot Hold:** Isolate closing packshots with minimal motion + explicit final hold (`logo dead-on camera`) so buyers can read the brand effortlessly.
 - [ ] **Authentic Acoustic Foley:** Pair physical textures with crisp dry foley (`heavy ceramic click`, `carbonated hiss`, `brushed metal magnetic snap`) via `veo31_lite` / `muse_video_2` native audio.
 
 ## 6. Cost Guardrails
