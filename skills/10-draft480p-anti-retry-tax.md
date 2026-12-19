@@ -11,7 +11,7 @@ primary_models:
   - veo31_lite
   - muse_video_2
   - image_upscale
-description: Eliminate the #1 budget killer in AI filmmaking (the Retry Tax) by staging every shot through a disciplined 3-tier funnel — $0.014 still framing lock, $0.068/$0.33 low-res motion blocking draft, and full-res master rendering strictly on winning prompts.
+description: "Eliminate the #1 budget killer in AI filmmaking (the Retry Tax) by staging every shot through a disciplined 3-tier funnel — still framing lock, low-res motion blocking draft, and full-res master rendering strictly on winning prompts."
 ---
 
 # 10 · Anti-Retry-Tax Pipeline (480p/720p Draft -> Winner Lock -> 1080p Master)
@@ -32,7 +32,7 @@ Verify every single variable at the cheapest tier capable of proving it:
 |---|---|---|---|---|
 | **Tier 1 · Composition & Casting Lock** | Framing, lens feel, lighting, signage spelling, face/wardrobe invariants | `muse_image_2` (2K still) or `nano_banana_3` (2K portrait) | **`$0.014`–`$0.085`** | `$1.50–$2.50` wasted on bad video framing |
 | **Tier 2 · Motion & Camera Draft** | Physical blocking, subject direction, lip-sync timing, camera velocity, cut flow | `vivix_w12` (`720p · 5s` `$0.068`) or `kling45` (`480p Draft · 5s` `$0.33`) | **`$0.068`–`$0.330`** | `4×` higher spend per attempt at `1080p` |
-| **Tier 3 · Winner Master Promotion** | Final theatrical polish ONLY on prompt + keyframe combinations already proven in Tier 1 & 2 | `muse_video_2` (`720p · 4s/8s` `$0.432/$0.864`), `veo31_lite` (`720p · 8s` `$0.203`), or `kling45` (`1080p`) | **1× clean take** | `3–5×` blind retries = `$6–$14+` |
+| **Tier 3 · Winner Master Promotion** | Final theatrical polish ONLY on prompt + keyframe combinations already proven in Tier 1 & 2 | `muse_video_2` (`720p · 4s/8s` `$0.162/$0.324`), `veo31_lite` (`720p · 8s` `$0.2025`), or `kling45` (`1080p`) | **1× clean take** | `3–5×` blind retries = `$6–$14+` |
 
 **Concrete Savings Proof (Verified Live Catalog Ratios):**
 - On `kling45`, `480p` Draft costs **80 credits (`$0.33` Club)** vs **315 credits** at `1080p` — nearly **4× cheaper** per take!

@@ -34,15 +34,15 @@ Structure every `9:16` vertical episode into five tight dramatic beats with zero
 |---|---|---|---|
 | Act 1 · Cold-Open Hook | `00:00–00:05` (5s) | Visual contradiction + sharpest line in the scene | `vivix_w12` (720p · 5s · `$0.068`) |
 | Act 2 · Escalation | `00:05–00:13` (8s) | Physical status shift, prop reveal, or arrival | `veo31_lite` (720p · 8s + audio · `$0.203`) |
-| Act 3 · Confrontation | `00:13–00:26` (5s + 8s) | Two-shot tension + hero acting/dialogue close-up | `kling45` (480p Draft · 5s · `$0.33`) -> `muse_video_2` (720p · 8s + audio · `$0.864`) |
+| Act 3 · Confrontation | `00:13–00:26` (5s + 8s) | Two-shot tension + hero acting/dialogue close-up | `kling45` (480p Draft · 5s · `$0.331`) -> `muse_video_2` (720p · 8s + audio · `$0.324`) |
 | Act 4 · Reversal | `00:26–00:41` (3×5s) | Fast cutbacks, chase/physical reveal, power flip | `vivix_w12` (720p · 5s · `$0.068` × 3) |
-| Act 5 · Cliffhanger | `00:41–00:45` (4s) | Unresolved mid-revelation freeze/dolly hold | `muse_video_2` (720p · 4s + audio · `$0.432`) |
+| Act 5 · Cliffhanger | `00:41–00:45` (4s) | Unresolved mid-revelation freeze/dolly hold | `muse_video_2` (720p · 4s + audio · `$0.162`) |
 
 ## 3. Model Routing Rules (`aiboom.ai` Club Pricing)
 
 - **Cast Anchors (Step 1):** Generate 1 turnaround sheet per speaking lead with `nano_banana_3` (2K · `$0.085`/img) before any video shot.
 - **Scene Keyframes (Step 2):** Generate location & signage anchors with `muse_image_2` (2K · `$0.014`/img, up to 10 photo refs, crisp text rendering).
-- **Dialogue & Acting Hero Shots:** Route to `muse_video_2` (720p · 4s `$0.432` / 8s `$0.864`, native audio + up to 10 photo refs) or `kling45` (480p Draft · 5s `$0.33` first, 1080p master only on approved takes).
+- **Dialogue & Acting Hero Shots:** Route to `muse_video_2` (720p · 4s `$0.162` / 8s `$0.324`, native audio + up to 10 photo refs) or `kling45` (480p Draft · 5s `$0.331` first, 1080p master only on approved takes).
 - **Atmospheric B-Roll & Transitions:** Route to `vivix_w12` (`$0.068` per 5s) or `veo31_lite` (`$0.203` per 8s with native room tone & SFX).
 - **Original Episode Score:** Run 1 call to `suno-v6` (`$0.081`, returns 2 stereo tracks) for cohesive tension stem + stinger.
 
@@ -96,6 +96,6 @@ Before calling `quote` on any video shot, verify all six gates:
 ## 7. Cost Guardrails
 
 - **Target Episode Cap:** `$2.00–$3.50` total Club spend for a complete 45s vertical episode (casting + keyframes + 8 video shots + Suno V6 score).
-- **Draft-First Discipline:** Validate risky physical choreography on `vivix_w12` (`$0.068`) or `kling45` 480p Draft (`$0.33`) before committing `muse_video_2` 8s (`$0.864`) or `kling45` 1080p renders.
+- **Draft-First Discipline:** Validate risky physical choreography on `vivix_w12` (`$0.068` base / `$0.108` `+ref`) or `kling45` 480p Draft (`$0.331`) before committing `muse_video_2` 8s (`$0.324`) or `kling45` 1080p renders.
 - **Batch Confirmation Rule:** Group all quotes into a single markdown budget table so the user approves once per production stage (Stage A: Stills, Stage B: Drafts, Stage C: Hero Shots + Score).
 - **No Unapproved Retries:** If a take drifts visually, diagnose the prompt defect first (check `03-cinematic-shot-and-camera-grammar.md`) and re-quote before calling `start` again.

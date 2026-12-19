@@ -5,18 +5,18 @@
   "originalWork": true,
   "mcpEndpoint": "https://aiboom.ai/mcp",
   "pricingSource": "https://aiboom.ai/prices.json",
-  "pricingVerifiedDate": "2026-12-17",
+  "pricingVerifiedDate": "2026-12-19",
   "aspect": "16:9",
   "targetDurationSeconds": 45,
   "totalDurationSeconds": 45,
   "priceTableUsd": {
-    "muse_image_2": 0.014,
-    "nano_banana_3": 0.085,
-    "vivix_w12_720p_5s": 0.068,
-    "veo31_lite_720p_8s": 0.203,
-    "kling45_480p_5s": 0.33,
-    "muse_video_2_720p_4s": 0.432,
-    "muse_video_2_720p_8s": 0.864,
+    "muse_image_2": 0.0135,
+    "nano_banana_3": 0.08505,
+    "vivix_w12_720p_5s_ref": 0.108,
+    "veo31_lite_720p_8s": 0.2025,
+    "kling45_480p_5s": 0.33075,
+    "muse_video_2_720p_4s": 0.162,
+    "muse_video_2_720p_8s": 0.324,
     "suno-v6": 0.081
   },
   "stills": [
@@ -28,9 +28,9 @@
       "resolution": "2K",
       "aspect": "16:9",
       "quantity": 1,
-      "unitCostUsd": 0.085,
-      "subtotalUsd": 0.085,
-      "prompt": "Professional film wardrobe casting turnaround sheet on seamless neutral light-gray cyclorama background, flat softbox lighting, zero color cast. Four aligned views of Detective Mara Vance: full-body front, full-body 3/4 profile, full-body rear, and upper-chest neutral portrait inset. Mid-30s woman with natural weathered skin, wet dark chin-length bob tucked behind left ear, faint silver scar above right brow, wearing heavy matte charcoal wool trench coat with upturned collar, dark turtleneck, black leather gloves, holding aged brass pocket chronometer. Sharp photographic continuity sheet, no text labels."
+      "unitCostUsd": 0.08505,
+      "subtotalUsd": 0.08505,
+      "prompt": "Professional 3-panel film wardrobe casting sheet on flat neutral mid-gray (#808080) cyclorama, even softbox lighting, zero color cast. Left panel: single sharp head-and-shoulders close-up portrait of Detective Mara Vance (mid-30s woman, natural weathered skin, wet dark chin-length bob tucked behind left ear, faint silver scar above right brow). Center and right panels: headless neck-down full-body front and full-body rear wardrobe crops (cropped cleanly below the jaw so only one face exists on the sheet) showing heavy matte charcoal wool trench coat with upturned collar, dark turtleneck, black leather gloves, and aged brass pocket chronometer. Sharp continuity reference, no text labels."
     },
     {
       "id": "KF-01",
@@ -40,8 +40,8 @@
       "resolution": "2K",
       "aspect": "16:9",
       "quantity": 1,
-      "unitCostUsd": 0.014,
-      "subtotalUsd": 0.014,
+      "unitCostUsd": 0.0135,
+      "subtotalUsd": 0.0135,
       "prompt": "16:9 widescreen 85mm macro cinema still, dark rain-slicked concrete commuter platform at midnight. An aged brass pocket chronometer lies half-submerged in a shallow puddle with hands frozen at 00:00, reflecting a crisp overhead cyan neon station sign reading PLATFORM 9 in rippled water. Fine raindrop impact rings, wet gravel micro-texture, subtle 35mm film grain, zero glossy CGI sheen."
     },
     {
@@ -52,8 +52,8 @@
       "resolution": "2K",
       "aspect": "16:9",
       "quantity": 1,
-      "unitCostUsd": 0.014,
-      "subtotalUsd": 0.014,
+      "unitCostUsd": 0.0135,
+      "subtotalUsd": 0.0135,
       "prompt": "16:9 widescreen 35mm anamorphic cinema still of an empty elevated urban transit platform in heavy midnight rain. Warm 2700K sodium-vapor ceiling canopy on screen-left contrasting with a flickering 6500K cyan glass ticket kiosk on screen-right. Crisp illuminated platform sign reads PLATFORM 9 - LAST TRAIN 00:00. Deep wet concrete reflections, rising rail mist, matte industrial steel columns, natural film grain."
     },
     {
@@ -64,8 +64,8 @@
       "resolution": "2K",
       "aspect": "16:9",
       "quantity": 1,
-      "unitCostUsd": 0.014,
-      "subtotalUsd": 0.014,
+      "unitCostUsd": 0.0135,
+      "subtotalUsd": 0.0135,
       "prompt": "16:9 widescreen 50mm noir still. Over-the-shoulder view of a tall lean courier in a wet pale slate-gray wool overcoat and silver-rimmed spectacles beneath a rain-streaked steel overhang, holding a brushed titanium briefcase cracked slightly open with a soft amber LED latch and a small luminous glass vial visible inside. Cool cyan ambient bounce, deep shadows, tactile wet wool grain."
     },
     {
@@ -76,8 +76,8 @@
       "resolution": "2K",
       "aspect": "16:9",
       "quantity": 1,
-      "unitCostUsd": 0.014,
-      "subtotalUsd": 0.014,
+      "unitCostUsd": 0.0135,
+      "subtotalUsd": 0.0135,
       "prompt": "16:9 widescreen 50mm anamorphic cinema still of brushed silver commuter train doors closed against heavy midnight rain on Platform 9. Behind rain-beaded window glass, a dark silhouette in pale slate overcoat and silver-rimmed spectacles looks back out into the storm. Warm interior cabin tungsten spill versus cold cyan platform reflections, atmospheric steam, crisp analog cinema aesthetic."
     }
   ],
@@ -88,15 +88,15 @@
       "durationSeconds": 5,
       "beat": "Act 1 - Cold-Open Hook",
       "modelId": "vivix_w12",
-      "priceKey": "vivix_w12_720p_5s",
+      "priceKey": "vivix_w12_720p_5s_ref",
       "resolution": "720p",
       "aspect": "16:9",
       "refIds": ["KF-01"],
       "cameraMove": "Static macro tilt-up from puddle to approaching boots",
       "audioCue": "Sharp metallic clink into water, steady heavy rain, distant electric rail hum",
       "quantity": 1,
-      "unitCostUsd": 0.068,
-      "subtotalUsd": 0.068,
+      "unitCostUsd": 0.108,
+      "subtotalUsd": 0.108,
       "prompt": "16:9 widescreen 85mm macro shot opening directly on rain-beaded concrete at midnight, zero fade-in. An aged brass pocket chronometer hits a shallow puddle beside reflected cyan neon PLATFORM 9 lettering, ripples radiating outward as hands lock at 00:00. At 2.5s black leather boots enter softly out of focus in the background and stop dead. Steady rain patter, crisp brass splash, rail hum."
     },
     {
@@ -112,8 +112,8 @@
       "cameraMove": "Smooth lateral tracking left-to-right at steady walking pace",
       "audioCue": "Heavy rain on wool coat, muffled station chime, distant approaching train headlights",
       "quantity": 1,
-      "unitCostUsd": 0.203,
-      "subtotalUsd": 0.203,
+      "unitCostUsd": 0.2025,
+      "subtotalUsd": 0.2025,
       "prompt": "16:9 widescreen 35mm anamorphic lateral tracking shot gliding smoothly left-to-right at walking pace. Detective Mara Vance (wet dark bob, heavy matte charcoal wool trench coat, upturned collar) steps out from beneath a warm 2700K sodium canopy into cool cyan rain on Platform 9. Twin commuter train headlights pierce fog far down the tracks, sweeping luminous glare across wet concrete reflections. Natural rain acoustics, wet boots on concrete, muffled overhead PA chime."
     },
     {
@@ -129,8 +129,8 @@
       "cameraMove": "Slow controlled push-in over courier shoulder",
       "audioCue": "Crisp titanium latch snap, subtle glass clink, rain drumming on canopy",
       "quantity": 1,
-      "unitCostUsd": 0.33,
-      "subtotalUsd": 0.33,
+      "unitCostUsd": 0.33075,
+      "subtotalUsd": 0.33075,
       "prompt": "16:9 widescreen 50mm over-the-shoulder shot, locked 180-degree screen axis. Courier in wet pale slate-gray wool overcoat cracks open brushed titanium briefcase beneath dark overhang; warm amber glow briefly illuminates a glass vial inside for 2.0s before he snaps the metal latch shut and turns his silver-rimmed spectacles sharply toward Mara approaching from camera-left. Subtle slow push-in, crisp metallic latch click, steady rain."
     },
     {
@@ -139,15 +139,15 @@
       "durationSeconds": 5,
       "beat": "Act 3B - Tension Cutaway",
       "modelId": "vivix_w12",
-      "priceKey": "vivix_w12_720p_5s",
+      "priceKey": "vivix_w12_720p_5s_ref",
       "resolution": "720p",
       "aspect": "16:9",
       "refIds": ["KF-02", "CAST-01"],
       "cameraMove": "Locked medium-close tripod shot",
       "audioCue": "Rising steel screech of incoming train brakes, heavy raindrops",
       "quantity": 1,
-      "unitCostUsd": 0.068,
-      "subtotalUsd": 0.068,
+      "unitCostUsd": 0.108,
+      "subtotalUsd": 0.108,
       "prompt": "16:9 widescreen locked tripod medium-close shot, 50mm anamorphic. Detective Mara Vance halts at the yellow concrete safety edge facing camera-right, rain dripping from wet dark chin-length bob and matte charcoal coat collar. She slowly lifts her gloved right hand out of her trench pocket clutching the brass chronometer chain as approaching train light flashes across her eyes. Crisp brake screech and heavy rain."
     },
     {
@@ -163,8 +163,8 @@
       "cameraMove": "Unbroken 8s Steadicam slow dolly-in settling to tight close-up",
       "audioCue": "Native spoken line + rain acoustics + distant train horn, zero music",
       "quantity": 1,
-      "unitCostUsd": 0.864,
-      "subtotalUsd": 0.864,
+      "unitCostUsd": 0.324,
+      "subtotalUsd": 0.324,
       "prompt": "Unbroken 8-second single-take Steadicam cinema shot, 16:9 widescreen, 40mm anamorphic lens, zero cuts. 0.0-2.5s: Camera glides slowly forward under flickering cyan kiosk overhang as Detective Mara Vance (charcoal trench coat, wet dark bob, faint brow scar) steps fully into crisp cyan key light. 2.5-5.8s: She raises the aged brass pocket chronometer slightly and speaks with calm low authority, visible cold breath mist: 'You left the clock running in Sector Four.' 5.8-8.0s: Camera settles into tight close-up on her unwavering gaze as silver train carriages rush past in soft background blur. Native rain foley, wet coat rustle, distant train horn, zero background music."
     },
     {
@@ -173,15 +173,15 @@
       "durationSeconds": 5,
       "beat": "Act 4A - Kinetic Reversal & Drop",
       "modelId": "vivix_w12",
-      "priceKey": "vivix_w12_720p_5s",
+      "priceKey": "vivix_w12_720p_5s_ref",
       "resolution": "720p",
       "aspect": "16:9",
       "refIds": ["KF-03"],
       "cameraMove": "Low-angle handheld whip-track left-to-right",
       "audioCue": "Metallic briefcase skid across wet concrete, splashing sprint footsteps, door chime",
       "quantity": 1,
-      "unitCostUsd": 0.068,
-      "subtotalUsd": 0.068,
+      "unitCostUsd": 0.108,
+      "subtotalUsd": 0.108,
       "prompt": "16:9 widescreen low-angle handheld tracking shot moving left-to-right. Courier in pale slate overcoat deliberately releases the brushed titanium briefcase so it skids hard across rain-drenched concrete throwing bright water spray, then sprints right toward sliding open silver commuter train doors. Cyan and amber light streaking through rain bokeh. Metallic scrape, urgent splashing footsteps, three-tone train departure chime."
     },
     {
@@ -190,15 +190,15 @@
       "durationSeconds": 5,
       "beat": "Act 4B - Door Isolation Beat",
       "modelId": "vivix_w12",
-      "priceKey": "vivix_w12_720p_5s",
+      "priceKey": "vivix_w12_720p_5s_ref",
       "resolution": "720p",
       "aspect": "16:9",
       "refIds": ["KF-04", "CAST-01"],
       "cameraMove": "Medium handheld push toward closing silver train doors",
       "audioCue": "Pneumatic hiss of sealing doors, accelerating electric traction motor",
       "quantity": 1,
-      "unitCostUsd": 0.068,
-      "subtotalUsd": 0.068,
+      "unitCostUsd": 0.108,
+      "subtotalUsd": 0.108,
       "prompt": "16:9 widescreen 50mm handheld push-in. Detective Mara Vance drops to one knee on wet Platform 9 concrete seizing the titanium briefcase handle right as silver commuter train doors slam shut with a sharp pneumatic hiss. Behind the rain-streaked glass window, the courier's pale slate silhouette stands motionless staring back as the train begins gliding out of frame. Pneumatic door seal, rising electric train motor hum."
     },
     {
@@ -214,8 +214,8 @@
       "cameraMove": "Tight slow dolly-in onto Mara's face illuminated by open briefcase",
       "audioCue": "Double latch snap, stark slow reverse mechanical tick, fading train rumble",
       "quantity": 1,
-      "unitCostUsd": 0.432,
-      "subtotalUsd": 0.432,
+      "unitCostUsd": 0.162,
+      "subtotalUsd": 0.162,
       "prompt": "Unbroken 4-second cliffhanger close-up, 16:9 widescreen, 50mm anamorphic, zero cuts. 0.0-1.6s: Mara kneels on empty rain-swept platform and pops both latches on the titanium briefcase; cold cyan internal light rises across her rain-streaked face. 1.6-4.0s: Briefcase lid tilts toward camera revealing a second identical brass chronometer ticking sharply backward beside a paper transit ticket stamped SECTOR 5; Mara's eyes widen fractionally as we hold on the reveal. Crisp metallic latch snap, stark mechanical reverse tick, receding train rumble in rain, zero music."
     }
   ],
@@ -237,11 +237,11 @@
     "videoShotsCount": 8,
     "audioRunsCount": 1,
     "totalJobsCount": 14,
-    "stillsUsd": 0.141,
-    "videoUsd": 2.101,
+    "stillsUsd": 0.13905,
+    "videoUsd": 1.45125,
     "audioUsd": 0.081,
-    "totalUsd": 2.323,
-    "displayTotalUsd": "$2.32",
+    "totalUsd": 1.6713,
+    "displayTotalUsd": "$1.67",
     "legacySubscriptionEstimateUsd": 14.4
   }
 }

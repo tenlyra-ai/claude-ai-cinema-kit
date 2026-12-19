@@ -33,7 +33,7 @@ Align exact segments to live `aiboom` video durations (`5s` and `4s`/`8s`):
 | **Hook Variant A (Problem Callout)** | `5s` | Raw handheld frustration moment + immediate visual interruption | `vivix_w12` (720p · 5s · `9:16`) | `$0.068` |
 | **Hook Variant B (Proof-First Demo)** | `5s` | Immediate before/after physical payoff in first 1.5 seconds | `vivix_w12` (720p · 5s · `9:16`) | `$0.068` |
 | **Hook Variant C (Pattern Interrupt)** | `5s` | Unexpected candid camera angle + bold spoken claim | `vivix_w12` (720p · 5s · `9:16`) | `$0.068` |
-| **Shared Body (Creator Demo + Voice)** | `8s`? / `5s` | Authentic creator holding real product + crisp spoken benefit | `muse_video_2` (720p · 4s `$0.432` or 8s `$0.864`) OR `veo31_lite` (`8s` `$0.203`) | `$0.203`–`$0.864` |
+| **Shared Body (Creator Demo + Voice)** | `8s` / `5s` | Authentic creator holding real product + crisp spoken benefit | `muse_video_2` (720p · 4s `$0.162` or 8s `$0.324`) OR `veo31_lite` (`8s` `$0.2025`) | `$0.162`–`$0.324` |
 | **Shared CTA / Offer Beat** | `5s` | Quick product hero close-up in hand + clean visual landing space for CTA pill | `vivix_w12` (720p · 5s · `9:16`) | `$0.068` |
 
 **Result:** **3 complete, distinct 15s–18s ad creatives** (including 1 creator persona anchor on `nano_banana_3` `$0.085` + 2 product-in-hand keyframes on `muse_image_2` `$0.028`) for **`$0.588` (budget Veo 3.1 Lite body) to `$1.249` (hero Muse Video 2.0 body)** total!
@@ -84,6 +84,6 @@ Glossy "cinematic" footage kills UGC CTR because viewers recognize ads in 0.4 se
 
 ## 6. Cost Guardrails
 
-- **Under `$1.25` for 3 Full Testable Ad Variants:** Use `vivix_w12` (`$0.068` / 5s) for rapid hook testing; only upgrade a proven winning ad hook to `muse_video_2` (`$0.432`–`$0.864`) after live CTR data validates the angle.
+- **Under `$1.00` for 3 Full Testable Ad Variants:** Use `vivix_w12` (`$0.068` base / `$0.108` `+ref` / 5s) for rapid hook testing; only upgrade a proven winning ad hook to `muse_video_2` (`$0.162`–`$0.324`) after live CTR data validates the angle.
 - **No Unnecessary Score Track:** Authentic UGC often performs better with raw room acoustics (`$0` audio cost); only add `suno-v6` (`$0.081`) when the brand explicitly requests an upbeat background bed.
 - **100% Auto-Refund Protection:** Any failed render refunds automatically on `aiboom.ai` — never eat failed generations out of ad-test budgets.

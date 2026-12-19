@@ -13,9 +13,9 @@ At midnight on rain-drenched Platform 9, Detective Mara Vance intercepts a silen
 | Format & Aspect | `16:9` Theatrical Widescreen (adaptable to `9:16` vertical drama) |
 | Exact Runtime | **45 seconds** (`8` continuous shots: `5 + 8 + 5 + 5 + 8 + 5 + 5 + 4`) |
 | Assets Rendered | `5` 2K stills + `8` video shots + `1` Suno V6 stereo score (`14` MCP jobs total) |
-| Verified Club Total | **`$2.32`** (`$2.323` exact at live `aiboom.ai/prices.json` Club rates) |
+| Verified Club Total | **`$1.67`** (`$1.6713` exact at live `aiboom.ai/prices.json` Club rates) |
 | Legacy `$59/mo` Burn | **`~$14.40+`** effective render cost + expiring monthly subscription lock-in |
-| Director Skills Used | `02` (Hook/Cliffhanger), `03` (Camera Grammar), `04` (Casting), `05` (Storyboard), `07` (Muse One-Shot), `10` (Anti-Retry-Tax) |
+| Director Skills Used | `02` (Hook/Cliffhanger), `03` (Camera Grammar), `04` (Headless-Body Casting), `05` (Storyboard), `07` (Muse One-Shot), `10` (Anti-Retry-Tax), `12` (Anti-Slop QC) |
 
 ## Original Cast & Visual Invariants
 
@@ -39,7 +39,7 @@ At midnight on rain-drenched Platform 9, Detective Mara Vance intercepts a silen
 
 - [storyboard.json](./storyboard.json) — Machine-verified 45s shot list, model routing, reference graph, prompts, and exact USD budget summary.
 - [mcp-calls.json](./mcp-calls.json) — Full step-by-step `aiboom` MCP call trace (`catalog -> quote -> confirmationGate -> start -> status`) for all 14 renders.
-- [cost-receipt.md](./cost-receipt.md) — Line-by-line `$2.32` Wholesale Club receipt vs legacy `$59/mo` subscriptions.
+- [cost-receipt.md](./cost-receipt.md) — Line-by-line `$1.67` (`$1.6713`) Wholesale Club receipt vs legacy `$59/mo` subscriptions.
 
 ## How to Run This Film Inside Claude / Cursor / ChatGPT
 
@@ -52,7 +52,7 @@ Run aiboom `catalog`, then call `quote` for Phase 1 (the 5 stills: CAST-01 and K
 Show me the itemized cost table and STOP for my approval before calling `start`.
 ```
 
-3. Approve Phase 1 stills (`$0.141`), inspect the signed PNG URLs, then approve Phase 2 video shots (`$2.101`) and Phase 3 Suno V6 score (`$0.081`).
+3. Approve Phase 1 stills (`$0.13905`), inspect the signed PNG URLs, then approve Phase 2 video shots (`$1.45125`) and Phase 3 Suno V6 score (`$0.081`).
 4. *(Optional local stitch — zero NLE GUI required)* Once all 8 MP4 clips and the Suno V6 MP3 are downloaded into `./renders/`:
 
 ```bash

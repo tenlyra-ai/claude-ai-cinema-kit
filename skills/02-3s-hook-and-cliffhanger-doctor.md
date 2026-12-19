@@ -40,7 +40,7 @@ Always deliver three distinct rewrites so the director chooses tone before quoti
 | Archetype | Opening Visual (0.0s–1.5s) | Audio / Line Trigger (1.5s–3.0s) | Best Model for Shot 01 |
 |---|---|---|---|
 | **A · Physical Contradiction** | Macro insert of an object that should not be there | Sharp mechanical SFX + 5-word accusation | `vivix_w12` (720p · 5s · `$0.068`) |
-| **B · Status Reversal** | Low-angle close-up on humiliated/trapped lead smiling calmly | Quiet, deadpan line flipping who holds leverage | `muse_video_2` (720p · 4s + audio · `$0.432`) |
+| **B · Status Reversal** | Low-angle close-up on humiliated/trapped lead smiling calmly | Quiet, deadpan line flipping who holds leverage | `muse_video_2` (720p · 4s + audio · `$0.162`) |
 | **C · Countdown / Motion Collision** | Handheld lateral whip toward closing doors or ticking signal | Breathless warning + rising industrial siren | `kling45` (480p Draft · 5s · `$0.33`) |
 
 ## 4. Exact `aiboom` MCP Cost-Preview Pattern
@@ -80,6 +80,6 @@ Every rewritten Hook (Shot 01) and Cliffhanger (Final Shot) must include four co
 ## 7. Cost Guardrails
 
 - **Rewriting Costs `$0.00`:** Iterate scripts, pacing, and hook hooks as many times as needed in text before touching a single credit.
-- **Cheap Hook A/B Testing:** When testing two competing 5s opening shots visually, quote them on `vivix_w12` (`$0.068` × 2 = `$0.136`) instead of jumping straight to hero models — save `muse_video_2` (`$0.432`–`$0.864`) for the winning concept.
+- **Cheap Hook A/B Testing:** When testing two competing 5s opening shots visually, quote them on `vivix_w12` (`$0.068` base / `$0.108` `+ref`) instead of jumping straight to hero models — save `muse_video_2` (`$0.162`–`$0.324`) or `kling45` 1080p for the winning concept.
 - **No Sunk-Cost Prompts:** Never polish a weak opening by throwing more `1080p` retries at it; fix the first 3 seconds in markdown first.
 - **Deliverable Format:** Always return (1) 3-bullet Failure Diagnosis, (2) 3 Hook Variants (`A/B/C`) with Visual + Line + SFX, (3) 1 Cliffhanger Rewrite, and (4) optional `$0` `quote` table for the chosen opener.

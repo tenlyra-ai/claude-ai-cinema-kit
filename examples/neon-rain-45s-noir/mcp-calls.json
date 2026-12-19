@@ -27,11 +27,11 @@
       "step": 3,
       "phase": "phase-1-stills",
       "assetId": "CAST-01",
-      "confirmationGate": "User reviews quote ($0.085 Club) and approves CAST-01 turnaround",
+      "confirmationGate": "User reviews quote ($0.08505 Club) and approves CAST-01 headless-body turnaround",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-CAST-01>",
-        "prompt": "Professional film wardrobe casting turnaround sheet on seamless neutral light-gray cyclorama background, flat softbox lighting, zero color cast. Four aligned views of Detective Mara Vance: full-body front, full-body 3/4 profile, full-body rear, and upper-chest neutral portrait inset. Mid-30s woman with natural weathered skin, wet dark chin-length bob tucked behind left ear, faint silver scar above right brow, wearing heavy matte charcoal wool trench coat with upturned collar, dark turtleneck, black leather gloves, holding aged brass pocket chronometer. Sharp photographic continuity sheet, no text labels."
+        "prompt": "Professional 3-panel film wardrobe casting sheet on flat neutral mid-gray (#808080) cyclorama, even softbox lighting, zero color cast. Left panel: single sharp head-and-shoulders close-up portrait of Detective Mara Vance (mid-30s woman, natural weathered skin, wet dark chin-length bob tucked behind left ear, faint silver scar above right brow). Center and right panels: headless neck-down full-body front and full-body rear wardrobe crops (cropped cleanly below the jaw so only one face exists on the sheet) showing heavy matte charcoal wool trench coat with upturned collar, dark turtleneck, black leather gloves, and aged brass pocket chronometer. Sharp continuity reference, no text labels."
       }
     },
     {
@@ -57,7 +57,7 @@
       "step": 6,
       "phase": "phase-1-stills",
       "assetId": "KF-01",
-      "confirmationGate": "User approves KF-01 ($0.014 Club)",
+      "confirmationGate": "User approves KF-01 ($0.0135 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-KF-01>",
@@ -87,7 +87,7 @@
       "step": 9,
       "phase": "phase-1-stills",
       "assetId": "KF-02",
-      "confirmationGate": "User approves KF-02 ($0.014 Club)",
+      "confirmationGate": "User approves KF-02 ($0.0135 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-KF-02>",
@@ -117,7 +117,7 @@
       "step": 12,
       "phase": "phase-1-stills",
       "assetId": "KF-03",
-      "confirmationGate": "User approves KF-03 ($0.014 Club)",
+      "confirmationGate": "User approves KF-03 ($0.0135 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-KF-03>",
@@ -147,7 +147,7 @@
       "step": 15,
       "phase": "phase-1-stills",
       "assetId": "KF-04",
-      "confirmationGate": "User approves KF-04 ($0.014 Club)",
+      "confirmationGate": "User approves KF-04 ($0.0135 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-KF-04>",
@@ -180,7 +180,7 @@
       "step": 18,
       "phase": "phase-2-video",
       "assetId": "SHOT-01",
-      "confirmationGate": "User approves SHOT-01 ($0.068 Club)",
+      "confirmationGate": "User approves SHOT-01 ($0.108 Club, +ref)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-01>",
@@ -214,7 +214,7 @@
       "step": 21,
       "phase": "phase-2-video",
       "assetId": "SHOT-02",
-      "confirmationGate": "User approves SHOT-02 ($0.203 Club)",
+      "confirmationGate": "User approves SHOT-02 ($0.2025 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-02>",
@@ -248,7 +248,7 @@
       "step": 24,
       "phase": "phase-2-video",
       "assetId": "SHOT-03",
-      "confirmationGate": "User approves SHOT-03 480p Draft ($0.330 Club, Anti-Retry-Tax pass)",
+      "confirmationGate": "User approves SHOT-03 480p Draft ($0.33075 Club, Anti-Retry-Tax pass)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-03>",
@@ -282,7 +282,7 @@
       "step": 27,
       "phase": "phase-2-video",
       "assetId": "SHOT-04",
-      "confirmationGate": "User approves SHOT-04 ($0.068 Club)",
+      "confirmationGate": "User approves SHOT-04 ($0.108 Club, +ref)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-04>",
@@ -316,7 +316,7 @@
       "step": 30,
       "phase": "phase-2-video",
       "assetId": "SHOT-05",
-      "confirmationGate": "User approves SHOT-05 Hero Muse Video 2.0 8s oner ($0.864 Club)",
+      "confirmationGate": "User approves SHOT-05 Hero Muse Video 2.0 8s oner ($0.324 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-05>",
@@ -350,7 +350,7 @@
       "step": 33,
       "phase": "phase-2-video",
       "assetId": "SHOT-06",
-      "confirmationGate": "User approves SHOT-06 ($0.068 Club)",
+      "confirmationGate": "User approves SHOT-06 ($0.108 Club, +ref)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-06>",
@@ -384,7 +384,7 @@
       "step": 36,
       "phase": "phase-2-video",
       "assetId": "SHOT-07",
-      "confirmationGate": "User approves SHOT-07 ($0.068 Club)",
+      "confirmationGate": "User approves SHOT-07 ($0.108 Club, +ref)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-07>",
@@ -418,7 +418,7 @@
       "step": 39,
       "phase": "phase-2-video",
       "assetId": "SHOT-08",
-      "confirmationGate": "User approves SHOT-08 Cliffhanger 4s Muse Video 2.0 ($0.432 Club)",
+      "confirmationGate": "User approves SHOT-08 Cliffhanger 4s Muse Video 2.0 ($0.162 Club)",
       "tool": "start",
       "arguments": {
         "quoteToken": "<quoteToken-SHOT-08>",

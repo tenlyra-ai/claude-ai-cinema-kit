@@ -76,8 +76,17 @@ function parseFrontmatter(content, relPath) {
     const kv = rawLine.match(/^([a-zA-Z0-9_-]+):\s*(.*)$/);
     assert(kv, `${relPath}: malformed frontmatter line: ${rawLine}`);
     const [, key, val] = kv;
+    const trimmedVal = val.trim();
+    const isQuoted =
+      (trimmedVal.startsWith('"') && trimmedVal.endsWith('"')) ||
+      (trimmedVal.startsWith("'") && trimmedVal.endsWith("'"));
+    if (!isQuoted && /\s#/.test(trimmedVal)) {
+      throw new Error(
+        `${relPath}: unquoted '#' comment hazard in frontmatter '${key}': ${trimmedVal}`
+      );
+    }
     currentKey = key;
-    fields[key] = val.trim();
+    fields[key] = isQuoted ? trimmedVal.slice(1, -1) : trimmedVal;
   }
   return fields;
 }
@@ -109,8 +118,8 @@ check("package.json valid JSON with Apache-2.0 and test script", () => {
   assert(pkg.scripts && pkg.scripts.test, "Missing scripts.test");
 });
 
-// 2. All 10 Director Skills
-console.log("\n2. Director Skills (skills/01..10)");
+// 2. All 13 Director Skills
+console.log("\n2. Director Skills (skills/01..13)");
 const EXPECTED_SKILLS = [
   "01-short-drama-director.md",
   "02-3s-hook-and-cliffhanger-doctor.md",
@@ -122,9 +131,12 @@ const EXPECTED_SKILLS = [
   "08-product-hero-commercial.md",
   "09-15s-ugc-ad-factory.md",
   "10-draft480p-anti-retry-tax.md",
+  "11-previs-3d-blocking-and-camera-map.md",
+  "12-anti-slop-take-doctor.md",
+  "13-hybrid-motion-and-viral-shorts.md",
 ];
 
-check("Exact 10 required skills exist in skills/", () => {
+check("Exact 13 required skills exist in skills/", () => {
   const actual = fs
     .readdirSync(path.join(ROOT, "skills"))
     .filter((f) => f.endsWith(".md"))
@@ -155,10 +167,22 @@ for (const filename of EXPECTED_SKILLS) {
       `${rel}: primary_models must list at least 3 models`
     );
 
-    // Mandatory MCP workflow & spend safety assertions
+    // Mandatory MCP workflow & spend safety assertions (presence + real sequence order)
     for (const token of ["catalog", "quote", "quoteToken", "start", "status"]) {
       assert(text.includes(token), `${rel}: missing required MCP token '${token}'`);
     }
+    const orderedSequenceRe =
+      /catalog[\s\S]*?\bquote\b[\s\S]*?(?:approv|confirm)[\s\S]*?\bstart\b[\s\S]*?\bstatus\b/i;
+    assert(
+      orderedSequenceRe.test(text),
+      `${rel}: MCP workflow must document catalog -> quote -> user confirmation -> start -> status in order`
+    );
+    // Catch invalid Vivix W1.2 sub-5s durations (Vivix minDuration is 5s)
+    assert(
+      !/vivix_w12[^\n]{0,60}\b[1-4]s\b/i.test(text) &&
+        !/\b[1-4]s\b[^\n]{0,60}vivix_w12/i.test(text),
+      `${rel}: invalid vivix_w12 duration < 5s detected`
+    );
     assert(
       /approv|confirm/i.test(text),
       `${rel}: missing explicit user confirmation/approval gate`
@@ -216,13 +240,14 @@ check("configs/chatgpt-mcp-guide.md covers OAuth 2.1 + 4 MCP tools", () => {
 // 4. Neon Rain 45s Noir Blueprint & Exact Math
 console.log("\n4. Neon Rain 45s Noir Blueprint & Cost Math");
 const VERIFIED_PRICES = {
-  muse_image_2: 0.014,
-  nano_banana_3: 0.085,
-  vivix_w12_720p_5s: 0.068,
-  veo31_lite_720p_8s: 0.203,
-  kling45_480p_5s: 0.33,
-  muse_video_2_720p_4s: 0.432,
-  muse_video_2_720p_8s: 0.864,
+  muse_image_2: 0.0135,
+  nano_banana_3: 0.08505,
+  vivix_w12_720p_5s: 0.0675,
+  vivix_w12_720p_5s_ref: 0.108,
+  veo31_lite_720p_8s: 0.2025,
+  kling45_480p_5s: 0.33075,
+  muse_video_2_720p_4s: 0.162,
+  muse_video_2_720p_8s: 0.324,
   "suno-v6": 0.081,
 };
 
@@ -233,6 +258,7 @@ const MAX_REFS = {
   veo31_lite: 4,
   kling45: 2,
   muse_video_2: 10,
+  happywan: 4,
 };
 
 const storyboard = JSON.parse(readText("examples/neon-rain-45s-noir/storyboard.json"));
@@ -306,7 +332,7 @@ check("storyboard.json unit costs match verified aiboom.ai Club prices & exact s
   assert(approxEqual(videoUsd, storyboard.budgetSummary.videoUsd), `videoUsd mismatch: ${videoUsd}`);
   assert(approxEqual(audioUsd, storyboard.budgetSummary.audioUsd), `audioUsd mismatch: ${audioUsd}`);
   assert(approxEqual(totalUsd, storyboard.budgetSummary.totalUsd), `totalUsd mismatch: ${totalUsd}`);
-  assert(approxEqual(totalUsd, 2.323), `Expected exact total $2.323, got $${totalUsd.toFixed(4)}`);
+  assert(approxEqual(totalUsd, 1.6713), `Expected exact total $1.6713, got $${totalUsd.toFixed(5)}`);
 });
 
 check("mcp-calls.json enforces catalog -> quote -> confirm -> start -> status for all 14 assets", () => {
@@ -339,6 +365,18 @@ check("mcp-calls.json enforces catalog -> quote -> confirm -> start -> status fo
         typeof cur.arguments?.quoteToken === "string" && cur.arguments.quoteToken.length > 5,
         `Step ${cur.step}: missing quoteToken in start arguments`
       );
+      const startRefs = Array.isArray(cur.arguments?.imageUrls) ? cur.arguments.imageUrls.length : 0;
+      const quoteRefs = prev.arguments?.refCount ?? 0;
+      assert(
+        startRefs === quoteRefs,
+        `Step ${cur.step}: quote refCount (${quoteRefs}) != start imageUrls.length (${startRefs})`
+      );
+      if (prev.arguments?.modelId === "vivix_w12") {
+        assert(
+          Number(prev.arguments?.seconds) >= 5,
+          `Step ${cur.step}: vivix_w12 seconds must be >= 5`
+        );
+      }
       assert(
         next && next.tool === "status" && next.assetId === cur.assetId,
         `Step ${cur.step}: 'start' must be followed by 'status' for ${cur.assetId}`
@@ -353,25 +391,26 @@ check("mcp-calls.json enforces catalog -> quote -> confirm -> start -> status fo
   );
 });
 
-check("cost-receipt.md and example README match verified $2.32 / $2.323 totals", () => {
+check("cost-receipt.md and example README match verified $1.67 / $1.6713 totals", () => {
   const receipt = readText("examples/neon-rain-45s-noir/cost-receipt.md");
   const exReadme = readText("examples/neon-rain-45s-noir/README.md");
-  assert(receipt.includes("$2.323") && receipt.includes("$2.32"), "cost-receipt.md missing exact total");
-  assert(exReadme.includes("$2.32") && exReadme.includes("45 seconds"), "example README missing total/runtime");
+  assert(receipt.includes("$1.6713") && receipt.includes("$1.67"), "cost-receipt.md missing exact total");
+  assert(exReadme.includes("$1.67") && exReadme.includes("45 seconds"), "example README missing total/runtime");
 });
 
 // 5. README and Launch Collateral
 console.log("\n5. README and Launch Collateral");
-check("README.md links all 10 skills, 5 clients, and verified positioning", () => {
+check("README.md links all 13 skills, 5 clients, and verified positioning", () => {
   const readme = readText("README.md");
   for (const term of [
     "https://aiboom.ai/mcp",
     "$9/mo",
-    "61 AI models",
+    "67 AI models",
+    "13 Markdown Director Skills",
     "45 free credits",
     "100% auto-refund",
     "eternal USD wallet",
-    "$2.32",
+    "$1.67",
     "Apache",
   ]) {
     assert(readme.includes(term), `README.md missing '${term}'`);
@@ -387,14 +426,15 @@ check("launch/ collateral complete (Show HN, Dev.to, 4 languages, 20% partner ou
   const social = readText("launch/SOCIAL_4LANGS.md");
   const partner = readText("launch/PARTNER_OUTREACH.md");
 
-  assert(showHn.includes("Show HN:") && showHn.includes("$2.32"), "SHOW_HN.md incomplete");
-  assert(devTo.includes("quoteToken") && devTo.includes("$2.32"), "DEV_TO_ARTICLE.md incomplete");
+  assert(showHn.includes("Show HN:") && showHn.includes("$1.67") && showHn.includes("13 Markdown"), "SHOW_HN.md incomplete");
+  assert(devTo.includes("quoteToken") && devTo.includes("$1.67") && devTo.includes("67"), "DEV_TO_ARTICLE.md incomplete");
   for (const lang of ["English (EN", "Portuguese", "Spanish (ES", "Russian (RU"]) {
     assert(social.includes(lang), `SOCIAL_4LANGS.md missing section: ${lang}`);
   }
+  assert(social.includes("$1.67") && social.includes("67"), "SOCIAL_4LANGS.md missing synced pricing/model count");
   assert(
-    partner.includes("20%") && partner.includes("partners@aiboomclub.com"),
-    "PARTNER_OUTREACH.md missing 20% revshare or partner email"
+    partner.includes("20%") && partner.includes("partners@aiboomclub.com") && partner.includes("$1.67"),
+    "PARTNER_OUTREACH.md missing 20% revshare, partner email, or synced pricing"
   );
 });
 

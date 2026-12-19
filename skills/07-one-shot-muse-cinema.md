@@ -20,13 +20,13 @@ Exploit Meta Muse Video 2.0's signature superpower — continuous `4–30s` sing
 
 - **Default Phase:** `plan-and-quote` (`$0` generation spend).
 - **Mandatory MCP Flow:** `catalog` -> `quote` -> **User Confirmation Gate** -> `start` (with `quoteToken`) -> `status`.
-- **Duration Discipline:** Because `muse_video_2` bills linearly by second (`720p · 4s = $0.432`, `720p · 8s = $0.864`), ALWAYS validate staging and look with `$0.014` `muse_image_2` stills and a `4s` proof take BEFORE quoting an `8s–30s` continuous oner.
+- **Duration Discipline:** Because `muse_video_2` bills linearly by second (`720p · 4s = $0.162`, `720p · 8s = $0.324`), ALWAYS validate staging and look with `$0.0135` `muse_image_2` stills and a `4s` proof take BEFORE quoting an `8s–30s` continuous oner.
 
 ## 2. When to Choose a Muse 2.0 One-Shot vs Multi-Cut Edit
 
 | Scene Requirement | Best Choice | Why |
 |---|---|---|
-| Unbroken confrontation, hallway walk-and-talk, or dramatic reveal with crisp spoken lines | **`muse_video_2` One-Shot** (`4s` `$0.432` / `8s` `$0.864`) | Zero cut seams, native synchronized acoustics, up to 10 photo refs lock cast + room + props simultaneously |
+| Unbroken confrontation, hallway walk-and-talk, or dramatic reveal with crisp spoken lines | **`muse_video_2` One-Shot** (`4s` `$0.162` / `8s` `$0.324`) | Zero cut seams, native synchronized acoustics, up to 10 photo refs lock cast + room + props simultaneously |
 | Fast action montage with 6 different locations | Multi-cut (`vivix_w12` `$0.068` + `veo31_lite` `$0.203`) | Cheaper per second and natural editorial rhythm across cuts |
 | Crisp on-screen signage, documents, QR codes, or labels inside the shot | **`muse_image_2` (`$0.014`) -> `muse_video_2`** | Meta Muse Image 2.0 locks exact typography cleanly before motion begins |
 
@@ -46,11 +46,11 @@ Exploit Meta Muse Video 2.0's signature superpower — continuous `4–30s` sing
 // Step 1: Verify muse_video_2 durationRange (4-30s), resolutions (720p), maxRefs (10) ($0)
 { "tool": "catalog", "arguments": {} }
 
-// Step 2: Quote opening keyframe ($0.014) + 8-second Muse Video 2.0 oner ($0.864) ($0)
+// Step 2: Quote opening keyframe ($0.0135) + 8-second Muse Video 2.0 oner ($0.324) ($0)
 { "tool": "quote", "arguments": { "modelId": "muse_image_2", "aspect": "16:9" } }
 { "tool": "quote", "arguments": { "modelId": "muse_video_2", "aspect": "16:9", "seconds": 8, "resolution": "720p", "refCount": 3 } }
 
-// Step 3: Show combined cost ($0.014 + $0.864 = $0.878) + choreography beats -> WAIT for "Approve"
+// Step 3: Show combined cost ($0.0135 + $0.324 = $0.3375) + choreography beats -> WAIT for "Approve"
 
 // Step 4: Render keyframe first (`start` -> `status`), then launch continuous oner
 {
@@ -82,12 +82,12 @@ Write every `muse_video_2` prompt as explicit second-by-second choreography so p
 ## 6. Anti-Drift Continuity Checklist
 
 - [ ] **Explicit "Zero Cuts" Directive:** Always state `unbroken single take, zero cuts` so the model does not insert an unwanted mid-clip edit.
-- [ ] **4s Proof Before Long Takes:** Never jump straight to a `15s` or `30s` take without validating the lighting, face lock, and voice tone in a `4s` (`$0.432`) or `8s` (`$0.864`) run.
+- [ ] **4s Proof Before Long Takes:** Never jump straight to a `15s` or `30s` take without validating the lighting, face lock, and voice tone in a `4s` (`$0.162`) or `8s` (`$0.324`) run.
 - [ ] **Dialogue Pacing Check:** `4s` = max `8` words; `8s` = max `18` words; include a `1.0s` natural silence beat at start or end for edit-friendly tails.
 - [ ] **Readable Prop Anchor:** If text/watch face/badge appears close-up, generate a dedicated `$0.014` `muse_image_2` reference image and attach it in `imageUrls`.
 
 ## 7. Cost Guardrails
 
-- **Surgical Hero Placement:** Reserve `muse_video_2` (`$0.432` 4s / `$0.864` 8s) for the centerpiece acting beat and final reveal — not generic B-roll.
-- **Ultra-Cheap Pre-Visualization:** Generate 3–4 lighting/framing variants on `muse_image_2` (`$0.014` × 4 = `$0.056`) to lock composition before spending `$0.432`–`$0.864` on video.
+- **Surgical Hero Placement:** Reserve `muse_video_2` (`$0.162` 4s / `$0.324` 8s) for the centerpiece acting beat and final reveal — not generic B-roll.
+- **Ultra-Cheap Pre-Visualization:** Generate 3–4 lighting/framing variants on `muse_image_2` (`$0.0135` × 4 = `$0.054`) to lock composition before spending `$0.162`–`$0.324` on video.
 - **Always Quote Exact `seconds` and `refCount`:** Pass exact `seconds` and `refCount` to `quote` every time so the user approves the precise server price before `start`.

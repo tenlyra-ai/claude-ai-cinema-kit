@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Claude AI Cinema Kit — Antigravity Installer
-# Installs the 10 Director Skills into ~/.agents/skills/claude-ai-cinema-kit
+# Installs the 13 Director Skills into ~/.agents/skills/claude-ai-cinema-kit
 # and registers https://aiboom.ai/mcp in ~/.gemini/antigravity/mcp_config.json.
 
 REPO_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -16,7 +16,7 @@ usage() {
 Usage: ./configs/antigravity.sh [--dry-run]
 
 Actions:
-  1. Copies all 10 Director Skills to ~/.agents/skills/claude-ai-cinema-kit/
+  1. Copies all 13 Director Skills to ~/.agents/skills/claude-ai-cinema-kit/
   2. Merges the 'aiboom' Streamable HTTP MCP server (https://aiboom.ai/mcp)
      into ~/.gemini/antigravity/mcp_config.json without overwriting other servers.
 
@@ -39,7 +39,7 @@ if [[ ! -d "${SKILLS_SRC}" ]]; then
   exit 1
 fi
 
-echo "[1/2] Installing 10 Director Skills -> ${SKILLS_DEST}"
+echo "[1/2] Installing 13 Director Skills -> ${SKILLS_DEST}"
 if [[ "${DRY_RUN}" == "true" ]]; then
   echo "  [dry-run] mkdir -p \"${SKILLS_DEST}\" && cp \"${SKILLS_SRC}\"/*.md \"${SKILLS_DEST}/\""
 else

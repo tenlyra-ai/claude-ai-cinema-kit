@@ -22,12 +22,12 @@ Once connected, verify these 4 tools appear on the `aiboom` connector:
 
 | Tool | Purpose | Spend? |
 |---|---|---|
-| `catalog` | Lists all 61 AI models, live credit quotes, resolutions, aspect ratios, durations, and max reference counts | Free |
+| `catalog` | Lists all 67 AI models, live credit quotes, resolutions, aspect ratios, durations, and max reference counts | Free |
 | `quote` | Returns an exact server-signed credit estimate and a single-use `quoteToken` (valid 10 minutes) | Free |
 | `start` | Launches a video, image, or Suno V6 audio render using a confirmed `quoteToken` | Paid (100% auto-refund on failed renders) |
 | `status` | Polls job progress and returns a temporary signed URL to the final MP4, PNG, or MP3 | Free |
 
-## 3. Load the 10 Director Skills into a ChatGPT Project
+## 3. Load the 13 Director Skills into a ChatGPT Project
 
 1. Create a new **ChatGPT Project** (e.g., `AI Cinema Studio`).
 2. Upload any or all `.md` files from `skills/` into **Project Files** (start with `05-storyboard-runtime-breakdown.md`, `07-one-shot-muse-cinema.md`, and `10-draft480p-anti-retry-tax.md`).
@@ -58,5 +58,5 @@ and stop for my approval before calling `start`.
 
 ## Pricing & Guarantees
 
-- **$9/mo Wholesale Club** — 60–80% cheaper than Higgsfield & Runway, 61 AI models, eternal USD wallet, 100% auto-refund on failed renders, 45 free credits on eligible sign-in.
+- **$9/mo Wholesale Club** — 60–80% cheaper than Higgsfield & Runway, 67 AI models, eternal USD wallet, 100% auto-refund on failed renders, 45 free credits on eligible sign-in.
 - Failed upstream renders automatically refund 100% back to your balance — zero retry penalties for provider errors.

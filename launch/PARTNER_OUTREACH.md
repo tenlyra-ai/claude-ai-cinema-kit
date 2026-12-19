@@ -11,13 +11,13 @@ Designed for direct, respectful 1-to-1 outreach to AI filmmakers, MCP builders, 
 
 ## Template 1 · AI Filmmaker / YouTube Creator (Short Email or DM)
 
-**Subject:** Open-source MCP kit for directing 45s shorts in Claude ($2.32 receipt)
+**Subject:** Open-source MCP kit for directing 45s shorts in Claude ($1.67 receipt)
 
 Hi [Name],
 
 Watched your recent breakdown on [specific video / film they actually made — cite one concrete technical detail]. The part about [specific observation, e.g., keeping character consistency across Kling shots without burning credits] stood out.
 
-We just released an Apache-2.0 open-source repo called **Claude AI Cinema Kit** (`github.com/tenlyra-ai/claude-ai-cinema-kit`): 10 Markdown Director Skills + a live remote MCP server (`https://aiboom.ai/mcp`) that enforces `quote` before `start` and pairs `$0.014` Meta Muse Image 2.0 keyframes with `$0.068` Vivix W1.2 / `$0.33` Kling 4.5 480p drafts and Meta Muse Video 2.0 hero oners. The full 45s original noir blueprint inside the repo comes to `$2.32` on our `$9/mo` Wholesale Club (60–80% cheaper than Higgsfield & Runway, 61 AI models, eternal USD wallet, 100% auto-refund on failed renders).
+We just released an Apache-2.0 open-source repo called **Claude AI Cinema Kit** (`github.com/tenlyra-ai/claude-ai-cinema-kit`): 13 Markdown Director Skills + a live remote MCP server (`https://aiboom.ai/mcp`) that enforces `quote` before `start` and pairs `$0.0135` Meta Muse Image 2.0 keyframes with `$0.108` Vivix W1.2 (`+ref`) / `$0.331` Kling 4.5 480p drafts, HappyWan 45s spots, and Meta Muse Video 2.0 hero oners. The full 45s original noir blueprint inside the repo comes to `$1.67` on our `$9/mo` Wholesale Club (60–80% cheaper than Higgsfield & Runway, 67 AI models, eternal USD wallet, 100% auto-refund on failed renders).
 
 No ask to promote anything blind — if you want to stress-test it on your own prompt pipeline, I can set you up with test credits immediately. And if you ever share it with your audience, our partner program pays **20% forever revshare** on Club and Agency memberships (no caps, no expiration).
 
@@ -31,13 +31,13 @@ aiboom.ai | partners@aiboomclub.com
 
 ## Template 2 · Claude Code / Cursor / MCP Open-Source Builder
 
-**Subject:** Built a quote-gated cinema MCP kit (10 .md skills, Apache-2.0)
+**Subject:** Built a quote-gated cinema MCP kit (13 .md skills, Apache-2.0)
 
 Hi [Name],
 
 Following your work on [specific MCP server / Claude Code skill repo they maintain].
 
-Thought this might be useful as a reference pattern: we shipped **Claude AI Cinema Kit** (`github.com/tenlyra-ai/claude-ai-cinema-kit`, Apache-2.0) — 10 Markdown Director Skills wired to `https://aiboom.ai/mcp` (Streamable HTTP + OAuth 2.1 PKCE).
+Thought this might be useful as a reference pattern: we shipped **Claude AI Cinema Kit** (`github.com/tenlyra-ai/claude-ai-cinema-kit`, Apache-2.0) — 13 Markdown Director Skills wired to `https://aiboom.ai/mcp` (Streamable HTTP + OAuth 2.1 PKCE).
 
 The design choice devs seem to appreciate most is the two-step spend guardrail: `start` will not run without a 10-minute server-signed `quoteToken` from `quote`, so agents cannot loop and drain balances silently while iterating on Meta Muse Video 2.0, Kling 4.5, Veo 3.1 Lite, or Suno V6.
 
